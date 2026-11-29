@@ -1,0 +1,23 @@
+{
+  "prompt": "Use case: photorealistic-natural\nAsset type: vertical social-media cover image\nPrimary request: A photorealistic Japanese kyotei motorboat race in late afternoon, with two or three boats in a close pack exiting a turn on an urban riverside course with light ripples.\nScene/backdrop: Warm low sunlight over an urban riverside race course. Keep the top 45% dark, calm, and visually uncluttered as clean negative space for a future title overlay, but do not render any title.\nSubject: Every boat is a genuine Japanese kyotei racing boat: single-seat, approximately 3 meters long, flat, low, and long relative to the racer, with a light-colored white or pale-gray hull; open cockpit with absolutely no canopy, roof, windshield, or bubble; one outboard motor at the stern and a large white spray plume behind it. Each racer crouches or kneels very low in the open cockpit, leaning forward with both hands on a small steering wheel, wearing a completely plain full-face helmet and plain racing suit; faces are not visible.\nStyle/medium: Natural high-end editorial sports photography, realistic water, spray, hull geometry, racers, and late-afternoon light.\nComposition/framing: Vertical 4:5. Boats occupy the lower half; two or three boats travel in the same direction as a close pack coming out of the turn. Top 45% remains dark and uncluttered.\nLighting/mood: Warm, dramatic low sunlight, energetic but credible.\nText (verbatim): none.\nConstraints: No recognizable real person. All boats must follow the kyotei design rules above.\nAvoid: absolutely no text, letters, words, digits, numbers, logos, brand marks, watermarks, signage, number plates, lane markers with symbols, or flags anywhere in the image. No offshore powerboats. No F1 tunnel boats. No enclosed cockpit, canopy, roof, windshield, or windshield bubble. No visible face.",
+  "image_size": {
+    "width": 1122,
+    "height": 1402,
+    "unit": "px"
+  },
+  "verification": {
+    "method": "visual inspection of the generated image",
+    "result": "pass",
+    "checks": {
+      "no_text_letters_or_numbers": true,
+      "no_logos_or_watermarks": true,
+      "no_flags": true,
+      "kyotei_boats_with_open_cockpits": true,
+      "two_or_three_boats_in_close_pack": true,
+      "top_45_percent_dark_and_uncluttered": true,
+      "no_recognizable_real_person": true
+    },
+    "notes": "Three light-colored, low-profile racing boats with open cockpits and stern outboard motors are shown in a close pack. Racers wear plain helmets and suits with faces obscured. No text, digits, logos, signage, number plates, flags, or watermarks are visible."
+  },
+  "sha256": "997ddd3b686f5d7aa613b4089acd828ee29028df8d978e3993b129a8e207c1ec"
+}
