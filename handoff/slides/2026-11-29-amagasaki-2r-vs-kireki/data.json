@@ -1,0 +1,301 @@
+{
+ "venue": "尼崎",
+ "period_start": "2026-04-17",
+ "first_day": "2026-05-08",
+ "last_day": "2026-11-28",
+ "days": 130,
+ "races": 1468,
+ "same_n": 741,
+ "diff_n": 727,
+ "same": {
+  "n": 741,
+  "win": 174,
+  "top2": 302,
+  "top3": 428,
+  "ex_top2": 442,
+  "boat1": 131,
+  "boat_mean": 3.44
+ },
+ "diff_r2": {
+  "n": 727,
+  "win": 129,
+  "top2": 241,
+  "top3": 376,
+  "ex_top2": 289,
+  "boat1": 114,
+  "boat_mean": 3.57
+ },
+ "diff_kk": {
+  "n": 727,
+  "win": 152,
+  "top2": 308,
+  "top3": 419,
+  "ex_top2": 375,
+  "boat1": 132,
+  "boat_mean": 3.42
+ },
+ "diff_better": {
+  "kk": 393,
+  "r2": 334
+ },
+ "both_not_boat1_r2": {
+  "n": 481,
+  "win": 42,
+  "top2": 118,
+  "top3": 213,
+  "ex_top2": 174,
+  "boat1": 0,
+  "boat_mean": 4.06
+ },
+ "both_not_boat1_kk": {
+  "n": 481,
+  "win": 59,
+  "top2": 155,
+  "top3": 238,
+  "ex_top2": 235,
+  "boat1": 0,
+  "boat_mean": 3.96
+ },
+ "today": [
+  {
+   "date": "2026-11-29",
+   "race": 1,
+   "same": false,
+   "r2": {
+    "boat": 1,
+    "motor": "32",
+    "motor_2r": "39.88",
+    "kireki": 39,
+    "name": "木村浩士"
+   },
+   "kk": {
+    "boat": 3,
+    "motor": "45",
+    "motor_2r": "39.52",
+    "kireki": 12,
+    "name": "古結宏"
+   },
+   "n_ranked": 63
+  },
+  {
+   "date": "2026-11-29",
+   "race": 2,
+   "same": false,
+   "r2": {
+    "boat": 5,
+    "motor": "55",
+    "motor_2r": "44.24",
+    "kireki": 11,
+    "name": "石塚久也"
+   },
+   "kk": {
+    "boat": 4,
+    "motor": "4",
+    "motor_2r": "43.20",
+    "kireki": 8,
+    "name": "川島拓郎"
+   },
+   "n_ranked": 63
+  },
+  {
+   "date": "2026-11-29",
+   "race": 3,
+   "same": false,
+   "r2": {
+    "boat": 3,
+    "motor": "35",
+    "motor_2r": "38.65",
+    "kireki": 26,
+    "name": "河野真也"
+   },
+   "kk": {
+    "boat": 6,
+    "motor": "51",
+    "motor_2r": "27.88",
+    "kireki": 20,
+    "name": "角山雄哉"
+   },
+   "n_ranked": 63
+  },
+  {
+   "date": "2026-11-29",
+   "race": 4,
+   "same": true,
+   "r2": {
+    "boat": 3,
+    "motor": "54",
+    "motor_2r": "41.32",
+    "kireki": 5,
+    "name": "山下昂大"
+   },
+   "kk": {
+    "boat": 3,
+    "motor": "54",
+    "motor_2r": "41.32",
+    "kireki": 5,
+    "name": "山下昂大"
+   },
+   "n_ranked": 63
+  },
+  {
+   "date": "2026-11-29",
+   "race": 5,
+   "same": true,
+   "r2": {
+    "boat": 6,
+    "motor": "16",
+    "motor_2r": "47.95",
+    "kireki": 18,
+    "name": "野中一平"
+   },
+   "kk": {
+    "boat": 6,
+    "motor": "16",
+    "motor_2r": "47.95",
+    "kireki": 18,
+    "name": "野中一平"
+   },
+   "n_ranked": 63
+  },
+  {
+   "date": "2026-11-29",
+   "race": 6,
+   "same": true,
+   "r2": {
+    "boat": 3,
+    "motor": "4",
+    "motor_2r": "43.20",
+    "kireki": 8,
+    "name": "川島拓郎"
+   },
+   "kk": {
+    "boat": 3,
+    "motor": "4",
+    "motor_2r": "43.20",
+    "kireki": 8,
+    "name": "川島拓郎"
+   },
+   "n_ranked": 63
+  },
+  {
+   "date": "2026-11-29",
+   "race": 7,
+   "same": true,
+   "r2": {
+    "boat": 1,
+    "motor": "23",
+    "motor_2r": "46.67",
+    "kireki": 3,
+    "name": "上原健次"
+   },
+   "kk": {
+    "boat": 1,
+    "motor": "23",
+    "motor_2r": "46.67",
+    "kireki": 3,
+    "name": "上原健次"
+   },
+   "n_ranked": 63
+  },
+  {
+   "date": "2026-11-29",
+   "race": 8,
+   "same": true,
+   "r2": {
+    "boat": 6,
+    "motor": "45",
+    "motor_2r": "39.52",
+    "kireki": 12,
+    "name": "古結宏"
+   },
+   "kk": {
+    "boat": 6,
+    "motor": "45",
+    "motor_2r": "39.52",
+    "kireki": 12,
+    "name": "古結宏"
+   },
+   "n_ranked": 63
+  },
+  {
+   "date": "2026-11-29",
+   "race": 9,
+   "same": true,
+   "r2": {
+    "boat": 2,
+    "motor": "56",
+    "motor_2r": "44.51",
+    "kireki": 1,
+    "name": "藤岡俊介"
+   },
+   "kk": {
+    "boat": 2,
+    "motor": "56",
+    "motor_2r": "44.51",
+    "kireki": 1,
+    "name": "藤岡俊介"
+   },
+   "n_ranked": 63
+  },
+  {
+   "date": "2026-11-29",
+   "race": 10,
+   "same": true,
+   "r2": {
+    "boat": 6,
+    "motor": "61",
+    "motor_2r": "46.29",
+    "kireki": 2,
+    "name": "吉川元浩"
+   },
+   "kk": {
+    "boat": 6,
+    "motor": "61",
+    "motor_2r": "46.29",
+    "kireki": 2,
+    "name": "吉川元浩"
+   },
+   "n_ranked": 63
+  },
+  {
+   "date": "2026-11-29",
+   "race": 11,
+   "same": true,
+   "r2": {
+    "boat": 5,
+    "motor": "23",
+    "motor_2r": "46.67",
+    "kireki": 3,
+    "name": "上原健次"
+   },
+   "kk": {
+    "boat": 5,
+    "motor": "23",
+    "motor_2r": "46.67",
+    "kireki": 3,
+    "name": "上原健次"
+   },
+   "n_ranked": 63
+  },
+  {
+   "date": "2026-11-29",
+   "race": 12,
+   "same": false,
+   "r2": {
+    "boat": 2,
+    "motor": "16",
+    "motor_2r": "47.95",
+    "kireki": 18,
+    "name": "野中一平"
+   },
+   "kk": {
+    "boat": 6,
+    "motor": "12",
+    "motor_2r": "39.88",
+    "kireki": 7,
+    "name": "夏山亮平"
+   },
+   "n_ranked": 63
+  }
+ ]
+}
