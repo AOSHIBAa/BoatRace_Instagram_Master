@@ -1,0 +1,22 @@
+{
+  "prompt": "Use case: photorealistic-natural\nAsset type: vertical Instagram cover image, 4:5 portrait\nPrimary request: A photorealistic Japanese-style kyotei motorboat race in late afternoon on an urban riverside course, with warm low sunlight and light ripples.\nScene/backdrop: subdued urban riverside course; keep the top 45% dark, simple, and uncluttered as clean negative space for later title overlay, but do not render any title.\nSubject: One authentic kyotei racing boat banking into a tight left turn around a plain orange-and-white cylindrical turn buoy. The boat is about 3 meters long, flat, low, and elongated relative to the racer, with a white or pale-grey hull. It has a clearly OPEN single-seat cockpit: absolutely no canopy, roof, windshield, or bubble. The racer crouches or kneels very low inside, leans forward, and holds a small steering wheel with both hands. The racer wears a completely plain full-face helmet and plain racing suit; the face is not visible. One outboard motor is mounted at the stern, throwing a large white spray plume that curves outward behind the turn.\nStyle/medium: natural high-end sports photography, believable hull geometry, water physics, and scale; no recognizable real person.\nComposition/framing: portrait 4:5; boat entirely in the lower half, dynamic banking angle; buoy clearly visible; top 45% dark and uncluttered.\nLighting/mood: warm low late-afternoon sunlight with dramatic but realistic contrast.\nText (verbatim): none.\nConstraints: No text of any kind. No letters, digits, logos, brands, watermarks, signage, number plates, flags, emblems, or readable markings anywhere in the image, including on boat, clothing, helmet, buoy, buildings, and shoreline. Keep all surfaces plain. One boat, one racer, one outboard motor.\nAvoid: offshore powerboat, F1 tunnel boat, enclosed cockpit, canopy, roof, windshield bubble, visible face, extra boats, extra people, pennants, banners, flags, signs, typography, symbols.",
+  "image_size": {
+    "width": 1122,
+    "height": 1402,
+    "unit": "px"
+  },
+  "verification": {
+    "method": "目視確認",
+    "result": "pass",
+    "checks": {
+      "文字・数字がない": "pass",
+      "ロゴ・透かし・看板がない": "pass",
+      "旗がない": "pass",
+      "人物が特定できない": "pass",
+      "オープンコックピットの競艇ボートである": "pass",
+      "上部約45%が暗く整理された余白である": "pass"
+    },
+    "notes": "生成画像を目視し、指定された禁止要素がなく、構図と被写体の要件を満たすことを確認した。"
+  },
+  "sha256": "692585b584ec4dec0fa2a61896c9795441b071cebbfd48c9b5e8e8a29b4828c6"
+}
