@@ -1,0 +1,30 @@
+{
+  "slides": [
+    {
+      "file": "s1.png",
+      "size_px": "1122x1402",
+      "attempts": 1
+    },
+    {
+      "file": "s2.png",
+      "size_px": "1122x1402",
+      "attempts": 1
+    },
+    {
+      "file": "s3.png",
+      "size_px": "1122x1402",
+      "attempts": 1
+    },
+    {
+      "file": "s4.png",
+      "size_px": "1122x1402",
+      "attempts": 1
+    },
+    {
+      "file": "s5.png",
+      "size_px": "1122x1402",
+      "attempts": 1
+    }
+  ],
+  "notes": "組み込み画像生成ツールを使用。各スライドを目視でexpected.jsonと1文字ずつ照合し、全項目が一致していること、余分な文字がないことを確認。再生成は不要でした。"
+}
