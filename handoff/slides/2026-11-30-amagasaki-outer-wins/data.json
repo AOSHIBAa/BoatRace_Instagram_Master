@@ -1,0 +1,383 @@
+{
+ "venue": "尼崎",
+ "period_start": "2026-04-17",
+ "first_day": "2026-05-08",
+ "last_day": "2026-11-29",
+ "days": 131,
+ "races": 1566,
+ "n_ranked_min": 51,
+ "n_ranked_today": 63,
+ "tiers": {
+  "t21_40": {
+   "n": 1469,
+   "win": 73,
+   "top2": 257,
+   "top3": 520,
+   "a1": 364,
+   "win_pct": 5.0,
+   "top2_pct": 17.5,
+   "top3_pct": 35.4,
+   "a1_pct": 24.8
+  },
+  "all": {
+   "n": 4627,
+   "win": 253,
+   "top2": 870,
+   "top3": 1698,
+   "a1": 1201,
+   "win_pct": 5.5,
+   "top2_pct": 18.8,
+   "top3_pct": 36.7,
+   "a1_pct": 26.0
+  },
+  "rest": {
+   "n": 3131,
+   "win": 145,
+   "top2": 519,
+   "top3": 1073,
+   "a1": 756,
+   "win_pct": 4.6,
+   "top2_pct": 16.6,
+   "top3_pct": 34.3,
+   "a1_pct": 24.1
+  },
+  "t1_20": {
+   "n": 1496,
+   "win": 108,
+   "top2": 351,
+   "top3": 625,
+   "a1": 445,
+   "win_pct": 7.2,
+   "top2_pct": 23.5,
+   "top3_pct": 41.8,
+   "a1_pct": 29.7
+  },
+  "top": {
+   "n": 1496,
+   "win": 108,
+   "top2": 351,
+   "top3": 625,
+   "a1": 445,
+   "win_pct": 7.2,
+   "top2_pct": 23.5,
+   "top3_pct": 41.8,
+   "a1_pct": 29.7
+  },
+  "t41": {
+   "n": 1633,
+   "win": 71,
+   "top2": 256,
+   "top3": 541,
+   "a1": 386,
+   "win_pct": 4.3,
+   "top2_pct": 15.7,
+   "top3_pct": 33.1,
+   "a1_pct": 23.6
+  },
+  "none": {
+   "n": 29,
+   "win": 1,
+   "top2": 6,
+   "top3": 12,
+   "a1": 6,
+   "win_pct": 3.4,
+   "top2_pct": 20.7,
+   "top3_pct": 41.4,
+   "a1_pct": 20.7
+  }
+ },
+ "by_boat": {
+  "4_rest": {
+   "n": 1023,
+   "win": 86,
+   "top2": 254,
+   "win_pct": 8.4,
+   "top2_pct": 24.8
+  },
+  "4_top": {
+   "n": 521,
+   "win": 66,
+   "top2": 182,
+   "win_pct": 12.7,
+   "top2_pct": 34.9
+  },
+  "5_rest": {
+   "n": 1059,
+   "win": 41,
+   "top2": 164,
+   "win_pct": 3.9,
+   "top2_pct": 15.5
+  },
+  "5_top": {
+   "n": 483,
+   "win": 32,
+   "top2": 113,
+   "win_pct": 6.6,
+   "top2_pct": 23.4
+  },
+  "6_rest": {
+   "n": 1049,
+   "win": 18,
+   "top2": 101,
+   "win_pct": 1.7,
+   "top2_pct": 9.6
+  },
+  "6_top": {
+   "n": 492,
+   "win": 10,
+   "top2": 56,
+   "win_pct": 2.0,
+   "top2_pct": 11.4
+  }
+ },
+ "by_class": {
+  "A1_rest": {
+   "n": 756,
+   "win": 54,
+   "top2": 190,
+   "win_pct": 7.1,
+   "top2_pct": 25.1
+  },
+  "A1_top": {
+   "n": 445,
+   "win": 59,
+   "top2": 163,
+   "win_pct": 13.3,
+   "top2_pct": 36.6
+  },
+  "notA1_rest": {
+   "n": 2375,
+   "win": 91,
+   "top2": 329,
+   "win_pct": 3.8,
+   "top2_pct": 13.9
+  },
+  "notA1_top": {
+   "n": 1051,
+   "win": 49,
+   "top2": 188,
+   "win_pct": 4.7,
+   "top2_pct": 17.9
+  }
+ },
+ "series": {
+  "rest": {
+   "n": 66,
+   "win": 2,
+   "top2": 7
+  },
+  "top": {
+   "n": 40,
+   "win": 4,
+   "top2": 12
+  }
+ },
+ "series_wins": [
+  {
+   "date": "2026-11-27",
+   "race": 2,
+   "boat": 4,
+   "entrance": "4",
+   "name": "角山雄哉",
+   "motor": "51",
+   "kireki": 21,
+   "n_ranked": 63,
+   "exhibition": "6.81",
+   "st": "0.21",
+   "sanrentan": [
+    "4-2-1",
+    11800
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "race": 4,
+   "boat": 5,
+   "entrance": "5",
+   "name": "吉川元浩",
+   "motor": "61",
+   "kireki": 3,
+   "n_ranked": 63,
+   "exhibition": "6.77",
+   "st": "0.24",
+   "sanrentan": [
+    "5-1-2",
+    2010
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "race": 8,
+   "boat": 4,
+   "entrance": "4",
+   "name": "石塚久也",
+   "motor": "55",
+   "kireki": 11,
+   "n_ranked": 63,
+   "exhibition": "6.77",
+   "st": "0.17",
+   "sanrentan": [
+    "4-2-6",
+    3770
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "race": 9,
+   "boat": 4,
+   "entrance": "4",
+   "name": "吉川元浩",
+   "motor": "61",
+   "kireki": 3,
+   "n_ranked": 63,
+   "exhibition": "6.76",
+   "st": "0.11",
+   "sanrentan": [
+    "4-1-5",
+    1300
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "race": 3,
+   "boat": 4,
+   "entrance": "4",
+   "name": "末永由楽",
+   "motor": "40",
+   "kireki": 25,
+   "n_ranked": 63,
+   "exhibition": "6.77",
+   "st": "0.04",
+   "sanrentan": [
+    "4-1-5",
+    8490
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "race": 9,
+   "boat": 6,
+   "entrance": "4",
+   "name": "西村拓也",
+   "motor": "38",
+   "kireki": 19,
+   "n_ranked": 63,
+   "exhibition": "6.71",
+   "st": "0.13",
+   "sanrentan": [
+    "6-1-5",
+    12180
+   ]
+  }
+ ],
+ "today": [
+  {
+   "race": 3,
+   "boat": 4,
+   "name": "山下昂大",
+   "class": "A2",
+   "motor": "54",
+   "kireki": 5,
+   "motor_2r": "41.32"
+  },
+  {
+   "race": 4,
+   "boat": 5,
+   "name": "土屋智則",
+   "class": "A1",
+   "motor": "39",
+   "kireki": 14,
+   "motor_2r": "41.18"
+  },
+  {
+   "race": 6,
+   "boat": 4,
+   "name": "西村拓也",
+   "class": "A1",
+   "motor": "38",
+   "kireki": 19,
+   "motor_2r": "26.32"
+  },
+  {
+   "race": 6,
+   "boat": 5,
+   "name": "夏山亮平",
+   "class": "B1",
+   "motor": "12",
+   "kireki": 7,
+   "motor_2r": "39.88"
+  },
+  {
+   "race": 7,
+   "boat": 5,
+   "name": "藤岡俊介",
+   "class": "A1",
+   "motor": "56",
+   "kireki": 1,
+   "motor_2r": "44.51"
+  },
+  {
+   "race": 8,
+   "boat": 5,
+   "name": "山下昂大",
+   "class": "A2",
+   "motor": "54",
+   "kireki": 5,
+   "motor_2r": "41.32"
+  },
+  {
+   "race": 8,
+   "boat": 6,
+   "name": "上原健次",
+   "class": "A2",
+   "motor": "23",
+   "kireki": 3,
+   "motor_2r": "46.67"
+  },
+  {
+   "race": 10,
+   "boat": 4,
+   "name": "古結宏",
+   "class": "A1",
+   "motor": "45",
+   "kireki": 12,
+   "motor_2r": "39.52"
+  },
+  {
+   "race": 10,
+   "boat": 6,
+   "name": "天野晶夫",
+   "class": "A2",
+   "motor": "24",
+   "kireki": 15,
+   "motor_2r": "34.30"
+  },
+  {
+   "race": 11,
+   "boat": 5,
+   "name": "石塚久也",
+   "class": "A2",
+   "motor": "55",
+   "kireki": 11,
+   "motor_2r": "44.24"
+  },
+  {
+   "race": 12,
+   "boat": 4,
+   "name": "野中一平",
+   "class": "A2",
+   "motor": "16",
+   "kireki": 17,
+   "motor_2r": "47.95"
+  },
+  {
+   "race": 12,
+   "boat": 5,
+   "name": "秦英悟",
+   "class": "A1",
+   "motor": "37",
+   "kireki": 6,
+   "motor_2r": "37.50"
+  }
+ ]
+}
