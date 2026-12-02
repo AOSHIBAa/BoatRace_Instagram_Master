@@ -1,0 +1,23 @@
+{
+  "prompt": "Use case: photorealistic-natural\nAsset type: vertical 4:5 Instagram cover image, closest available size to 1080x1350\nPrimary request: A photorealistic Japanese-style kyotei motorboat night race under bright stadium floodlights, with distant city lights softly blurred in the background and calm dark water.\nSubject: Exactly one authentic kyotei racing boat, about 3 meters long, flat, low, and long relative to the racer, with a light white or pale-grey hull. It has a fully OPEN single-seat cockpit: absolutely no canopy, roof, or windshield bubble. One racer crouches or kneels very low inside, leaning forward, both hands on a small steering wheel, wearing a completely plain full-face helmet and completely plain racing suit; the face is not visible. One outboard motor is mounted on the stern, producing a large white spray plume trailing behind. The boat runs straight at full speed.\nComposition/framing: Low side angle. Place the entire boat in the lower half. Keep the top 45 percent dark, clean, and visually uncluttered as negative space for a title to be added later. Vertical 4:5 composition.\nLighting/mood: Dramatic but realistic night photography under bright stadium floodlights; crisp boat and spray; subtle reflections on dark water; distant city lights blurred.\nText: none.\nConstraints: No recognizable real person. The craft must unmistakably resemble a compact Japanese kyotei racing hydroplane, not an offshore powerboat and not an F1 tunnel boat. Only one boat and one racer.\nAvoid: absolutely no text, letters, words, digits, numbers, logos, branding, watermarks, signage, number plates, emblems, labels, or flags anywhere in the image, including on helmet, suit, hull, motor, stadium, or background. No closed cockpit, no canopy, no roof, no windshield bubble.",
+  "image_size": {
+    "width": 1122,
+    "height": 1402,
+    "unit": "px"
+  },
+  "verification": {
+    "method": "目視確認",
+    "result": "pass",
+    "checks": {
+      "文字・数字がない": "pass",
+      "ロゴ・透かし・看板がない": "pass",
+      "旗がない": "pass",
+      "人物が特定できない": "pass",
+      "オープンコックピットの競艇ボートである": "pass",
+      "夜間の照明と遠景の街明かりがある": "pass",
+      "上部約45%が暗く整理された余白である": "pass"
+    },
+    "notes": "生成画像を目視し、文字・数字・ロゴ・透かし・看板・旗がなく、指定された夜間の構図、被写体、オープンコックピット、および上部余白の要件を満たすことを確認した。"
+  },
+  "sha256": "dc69f1b712855c1a0f80d9c5f6eec5cf241dcd8fe808f552497e6953b2d629ba"
+}
