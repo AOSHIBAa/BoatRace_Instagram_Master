@@ -1,0 +1,25 @@
+{
+  "prompt": "Use case: photorealistic-natural\nAsset type: vertical social-media cover image\nPrimary request: A photorealistic Japanese-style kyotei motorboat racing scene on a wide lake course, with soft mountains on the horizon, an overcast sky, and gentle swell.\nSubject: One authentic single-seat kyotei racing boat, about 3 meters long, flat, low, and long relative to the racer, with a light white or pale-grey hull. It has an OPEN cockpit with no canopy, no roof, and no windshield bubble. The racer crouches or kneels very low inside the open cockpit, leaning forward with both hands on a small steering wheel. The racer wears a completely plain full-face helmet and completely plain racing suit; the face is not visible. One outboard motor is mounted on the stern, throwing a large white spray plume behind it. The boat banks into a tight left turn around one orange-and-white cylindrical turn buoy, with spray curving outward.\nComposition/framing: Portrait 4:5 composition. Place the boat and buoy entirely in the lower half. Keep the top 45 percent dark, atmospheric, and visually uncluttered as negative space for a title to be overlaid later.\nLighting/mood: Natural diffused overcast light, dramatic but realistic sports photography.\nConstraints: The craft must unmistakably resemble a Japanese kyotei racing boat, not an offshore powerboat or an F1 tunnel boat. Only an open cockpit. No recognizable real person.\nAvoid: Absolutely no text, letters, digits, numbers, logos, emblems, branding, watermarks, signage, number plates, pennants, banners, or flags anywhere in the image, including clothing, helmet, boat, buoy, water, shoreline, and sky. No closed cockpit, canopy, roof, or windshield bubble.",
+  "image_size": {
+    "width": 1122,
+    "height": 1402,
+    "unit": "px"
+  },
+  "verification": {
+    "method": "Visual inspection of the generated image plus PNG header validation.",
+    "result": "pass",
+    "checks": {
+      "no_text_letters_or_numbers": true,
+      "no_logos_or_watermarks": true,
+      "no_flags": true,
+      "no_signage_or_number_plates": true,
+      "no_recognizable_real_person": true,
+      "open_cockpit_no_canopy_roof_or_windshield_bubble": true,
+      "kyotei_style_single_seat_boat_with_outboard_motor": true,
+      "tight_left_turn_around_orange_white_cylindrical_buoy": true,
+      "dark_uncluttered_top_area": true
+    },
+    "notes": "The image contains one low, light-colored open-cockpit racing boat in the lower half, a crouched racer in plain white gear with the face obscured, one stern outboard motor, a large curving spray plume, and one orange-and-white cylindrical buoy. The upper area is dark and uncluttered. No text, digits, logos, watermarks, signage, number plates, or flags were observed."
+  },
+  "sha256": "081034cd99e9f5a5d6d7a1b48ea5acbaaa9164d58bb975fdb8f9d3aa1950ee0a"
+}
