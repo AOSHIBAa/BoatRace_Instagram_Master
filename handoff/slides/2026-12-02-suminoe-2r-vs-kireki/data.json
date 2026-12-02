@@ -1,0 +1,206 @@
+{
+ "venue": "住之江",
+ "period_start": "2026-04-03",
+ "first_day": "2026-04-03",
+ "last_day": "2026-12-01",
+ "races": 1512,
+ "n_motors": 65,
+ "motor_2r_median": 34.03,
+ "gap": [
+  {
+   "motor": 85,
+   "motor_2r": 38.57,
+   "r2_rank": 14,
+   "kireki": 65,
+   "starts": 143,
+   "ex_top2_pct": 14.0
+  },
+  {
+   "motor": 27,
+   "motor_2r": 36.73,
+   "r2_rank": 18,
+   "kireki": 42,
+   "starts": 140,
+   "ex_top2_pct": 38.6
+  },
+  {
+   "motor": 19,
+   "motor_2r": 36.62,
+   "r2_rank": 19,
+   "kireki": 44,
+   "starts": 136,
+   "ex_top2_pct": 30.1
+  },
+  {
+   "motor": 71,
+   "motor_2r": 35.86,
+   "r2_rank": 23,
+   "kireki": 43,
+   "starts": 146,
+   "ex_top2_pct": 32.2
+  },
+  {
+   "motor": 75,
+   "motor_2r": 35.46,
+   "r2_rank": 25,
+   "kireki": 50,
+   "starts": 141,
+   "ex_top2_pct": 24.1
+  },
+  {
+   "motor": 73,
+   "motor_2r": 35.17,
+   "r2_rank": 26,
+   "kireki": 40,
+   "starts": 147,
+   "ex_top2_pct": 38.8
+  },
+  {
+   "motor": 17,
+   "motor_2r": 34.97,
+   "r2_rank": 28,
+   "kireki": 62,
+   "starts": 135,
+   "ex_top2_pct": 21.5
+  },
+  {
+   "motor": 83,
+   "motor_2r": 34.51,
+   "r2_rank": 31,
+   "kireki": 52,
+   "starts": 144,
+   "ex_top2_pct": 32.6
+  }
+ ],
+ "groups": {
+  "top10": {
+   "n": 1404,
+   "ex_top2": 699,
+   "ex_top2_pct": 49.8,
+   "fin": 1389,
+   "r2": 549,
+   "r2_pct": 39.5,
+   "a1": 348,
+   "a1_pct": 24.8
+  },
+  "gap": {
+   "n": 1132,
+   "ex_top2": 329,
+   "ex_top2_pct": 29.1,
+   "fin": 1119,
+   "r2": 407,
+   "r2_pct": 36.4,
+   "a1": 382,
+   "a1_pct": 33.7
+  },
+  "all": {
+   "n": 9055,
+   "ex_top2": 3024,
+   "ex_top2_pct": 33.4,
+   "fin": 8951,
+   "r2": 3022,
+   "r2_pct": 33.8,
+   "a1": 2732,
+   "a1_pct": 30.2
+  }
+ },
+ "today": [
+  {
+   "race": 1,
+   "boat": 3,
+   "motor": 19,
+   "racer": "小坂風太",
+   "class": "B2"
+  },
+  {
+   "race": 4,
+   "boat": 3,
+   "motor": 17,
+   "racer": "谷口健一",
+   "class": "B1"
+  },
+  {
+   "race": 5,
+   "boat": 1,
+   "motor": 71,
+   "racer": "宗行治哉",
+   "class": "A1"
+  },
+  {
+   "race": 5,
+   "boat": 3,
+   "motor": 83,
+   "racer": "井上尚悟",
+   "class": "B1"
+  },
+  {
+   "race": 5,
+   "boat": 4,
+   "motor": 27,
+   "racer": "滝沢崚",
+   "class": "B1"
+  },
+  {
+   "race": 6,
+   "boat": 2,
+   "motor": 19,
+   "racer": "小坂風太",
+   "class": "B2"
+  },
+  {
+   "race": 6,
+   "boat": 6,
+   "motor": 73,
+   "racer": "百武翔",
+   "class": "A2"
+  },
+  {
+   "race": 8,
+   "boat": 1,
+   "motor": 75,
+   "racer": "柳橋宏紀",
+   "class": "A2"
+  },
+  {
+   "race": 8,
+   "boat": 4,
+   "motor": 17,
+   "racer": "谷口健一",
+   "class": "B1"
+  },
+  {
+   "race": 10,
+   "boat": 3,
+   "motor": 27,
+   "racer": "滝沢崚",
+   "class": "B1"
+  },
+  {
+   "race": 11,
+   "boat": 3,
+   "motor": 85,
+   "racer": "小池公生",
+   "class": "B1"
+  },
+  {
+   "race": 11,
+   "boat": 5,
+   "motor": 71,
+   "racer": "宗行治哉",
+   "class": "A1"
+  },
+  {
+   "race": 12,
+   "boat": 3,
+   "motor": 75,
+   "racer": "柳橋宏紀",
+   "class": "A2"
+  }
+ ],
+ "prev_day": {
+  "n": 11,
+  "ex_top2": 2,
+  "win": 1,
+  "r2": 3
+ }
+}
