@@ -1,0 +1,10 @@
+{
+  "slides": [
+    {"file": "s1.png", "size_px": "1122x1402", "attempts": 1},
+    {"file": "s2.png", "size_px": "1122x1402", "attempts": 2},
+    {"file": "s3.png", "size_px": "1122x1402", "attempts": 1},
+    {"file": "s4.png", "size_px": "1122x1402", "attempts": 1},
+    {"file": "s5.png", "size_px": "1122x1402", "attempts": 1}
+  ],
+  "notes": "Built-in image generation tool used. Each final slide was visually inspected against expected.json item by item. s2 was regenerated once to correct headline color treatment and tighten fidelity of the label; all selected final slides were judged to contain the required text without additional text."
+}
