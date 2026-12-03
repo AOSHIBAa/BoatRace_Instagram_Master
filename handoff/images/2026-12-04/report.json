@@ -1,0 +1,24 @@
+{
+  "prompt": "Use case: photorealistic-natural\nAsset type: vertical Instagram cover image, 4:5 portrait\nPrimary request: Create a photorealistic Japanese-style kyotei motorboat racing scene on a wide lake course with soft mountains on the horizon, an overcast sky, and gentle swell.\nScene/backdrop: Wide Japanese lake racing course, distant soft mountain silhouettes, subdued overcast atmosphere, natural water texture.\nSubject: One authentic kyotei racing boat running straight at full speed, viewed from a low side angle. The boat is a single-seat racing boat about 3 meters long, flat, low, and long relative to the racer, with a light white or pale-grey hull. It has a fully OPEN cockpit: no canopy, no roof, no windshield or bubble. The racer crouches or kneels very low inside, leans forward, and holds a small steering wheel with both hands. Racer wears a completely plain full-face helmet and plain racing suit; face is not visible. One outboard motor is mounted at the stern, producing a large white spray plume trailing behind.\nComposition/framing: Vertical 4:5 portrait. Boat entirely in the lower half. Preserve the top 45 percent as dark, uncluttered negative space for later title overlay. Strong sense of speed, spray trailing behind the boat.\nLighting/mood: Moody natural overcast daylight, realistic documentary sports photography.\nConstraints: Boat must unmistakably be a Japanese kyotei racing boat, not an offshore powerboat and not an F1 tunnel boat. No recognizable real person. The image must contain absolutely no written or symbolic graphic content.\nAvoid: Any text, letters, digits, numbers, logos, branding, watermarks, signage, number plates, flags, pennants, banners, labels, decals, emblems, or readable markings anywhere. No canopy, roof, windshield bubble, enclosed cockpit, offshore powerboat, or F1 tunnel boat.",
+  "image_size": {
+    "width": 1122,
+    "height": 1402,
+    "unit": "px"
+  },
+  "verification": {
+    "method": "visual inspection",
+    "result": "pass",
+    "checks": {
+      "no_text_letters_or_numbers": true,
+      "no_logos_or_watermarks": true,
+      "no_flags_signage_or_number_plates": true,
+      "no_recognizable_real_person": true,
+      "kyotei_style_open_cockpit_boat": true,
+      "single_outboard_motor_and_spray": true,
+      "boat_in_lower_half": true,
+      "top_45_percent_dark_and_uncluttered": true
+    },
+    "notes": "Confirmed visually that the image contains no text, numbers, logos, flags, signage, or watermarks. The racer is anonymous with the face hidden, the low light-colored kyotei boat has an open cockpit and one stern outboard motor, and the upper area remains dark and uncluttered."
+  },
+  "sha256": "733d3d8e930fcf242721d3ecd4aa035631d12320ea5d69f8bbfddbbfb2488dab"
+}
