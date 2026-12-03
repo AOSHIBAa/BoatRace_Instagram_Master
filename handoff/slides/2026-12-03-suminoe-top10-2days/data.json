@@ -1,0 +1,665 @@
+{
+ "venue": "住之江",
+ "period_start": "2026-04-03",
+ "races_total": 1500,
+ "n_motors": 65,
+ "motor_2r_median": 33.58,
+ "days": [
+  "2026-12-01",
+  "2026-12-02"
+ ],
+ "races_2days": 24,
+ "top10": [
+  {
+   "rank": 1,
+   "motor": "38",
+   "motor_2r_today": "41.33",
+   "motor_2r_json": 42.55,
+   "hidden": false,
+   "name": "末永祐輝",
+   "class": "A1",
+   "ride_list": [
+    {
+     "date": "2026-12-01",
+     "race": 11,
+     "boat": 1,
+     "entrance": "1",
+     "ex": 6.72,
+     "ex_rank": 1,
+     "pos": "3",
+     "sanrentan": [
+      "4-5-1",
+      9820
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "race": 3,
+     "boat": 2,
+     "entrance": "2",
+     "ex": 6.71,
+     "ex_rank": 1,
+     "pos": "2",
+     "sanrentan": [
+      "1-2-5",
+      2470
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "race": 10,
+     "boat": 6,
+     "entrance": "6",
+     "ex": 6.74,
+     "ex_rank": 1,
+     "pos": "4",
+     "sanrentan": [
+      "1-2-4",
+      570
+     ]
+    }
+   ],
+   "rides": 3,
+   "ex_top2": 3,
+   "top2": 1,
+   "wins": 0,
+   "ex_top2_pct": 100.0,
+   "top2_pct": 33.3,
+   "wins_pct": 0.0
+  },
+  {
+   "rank": 2,
+   "motor": "80",
+   "motor_2r_today": "46.98",
+   "motor_2r_json": 47.1,
+   "hidden": false,
+   "name": "藤田俊祐",
+   "class": "B1",
+   "ride_list": [
+    {
+     "date": "2026-12-01",
+     "race": 4,
+     "boat": 5,
+     "entrance": "5",
+     "ex": 6.78,
+     "ex_rank": 3,
+     "pos": "5",
+     "sanrentan": [
+      "1-3-2",
+      1900
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "race": 10,
+     "boat": 3,
+     "entrance": "3",
+     "ex": 6.8,
+     "ex_rank": 2,
+     "pos": "6",
+     "sanrentan": [
+      "4-2-6",
+      38080
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "race": 7,
+     "boat": 1,
+     "entrance": "2",
+     "ex": 6.76,
+     "ex_rank": 1,
+     "pos": "4",
+     "sanrentan": [
+      "6-3-4",
+      3980
+     ]
+    }
+   ],
+   "rides": 3,
+   "ex_top2": 2,
+   "top2": 0,
+   "wins": 0,
+   "ex_top2_pct": 66.7,
+   "top2_pct": 0.0,
+   "wins_pct": 0.0
+  },
+  {
+   "rank": 3,
+   "motor": "35",
+   "motor_2r_today": "38.00",
+   "motor_2r_json": 34.29,
+   "hidden": false,
+   "name": "平田忠則",
+   "class": "A1",
+   "ride_list": [
+    {
+     "date": "2026-12-01",
+     "race": 6,
+     "boat": 6,
+     "entrance": "6",
+     "ex": 6.83,
+     "ex_rank": 2,
+     "pos": "2",
+     "sanrentan": [
+      "3-6-5",
+      8540
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "race": 12,
+     "boat": 2,
+     "entrance": "2",
+     "ex": 6.78,
+     "ex_rank": 3,
+     "pos": "2",
+     "sanrentan": [
+      "1-2-4",
+      730
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "race": 7,
+     "boat": 3,
+     "entrance": "4",
+     "ex": 6.78,
+     "ex_rank": 2,
+     "pos": "2",
+     "sanrentan": [
+      "6-3-4",
+      3980
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "race": 12,
+     "boat": 1,
+     "entrance": "1",
+     "ex": 7.0,
+     "ex_rank": 6,
+     "pos": "1",
+     "sanrentan": [
+      "1-5-6",
+      1900
+     ]
+    }
+   ],
+   "rides": 4,
+   "ex_top2": 2,
+   "top2": 4,
+   "wins": 1,
+   "ex_top2_pct": 50.0,
+   "top2_pct": 100.0,
+   "wins_pct": 25.0
+  },
+  {
+   "rank": 4,
+   "motor": "11",
+   "motor_2r_today": "40.00",
+   "motor_2r_json": 40.44,
+   "hidden": false,
+   "name": "山一鉄也",
+   "class": "A2",
+   "ride_list": [
+    {
+     "date": "2026-12-01",
+     "race": 8,
+     "boat": 1,
+     "entrance": "1",
+     "ex": 6.72,
+     "ex_rank": 1,
+     "pos": "1",
+     "sanrentan": [
+      "1-2-3",
+      710
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "race": 1,
+     "boat": 4,
+     "entrance": "4",
+     "ex": 6.72,
+     "ex_rank": 1,
+     "pos": "2",
+     "sanrentan": [
+      "1-4-6",
+      1610
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "race": 11,
+     "boat": 6,
+     "entrance": "6",
+     "ex": 6.76,
+     "ex_rank": 1,
+     "pos": "3",
+     "sanrentan": [
+      "4-1-6",
+      5410
+     ]
+    }
+   ],
+   "rides": 3,
+   "ex_top2": 3,
+   "top2": 2,
+   "wins": 1,
+   "ex_top2_pct": 100.0,
+   "top2_pct": 66.7,
+   "wins_pct": 33.3
+  },
+  {
+   "rank": 5,
+   "motor": "20",
+   "motor_2r_today": "42.76",
+   "motor_2r_json": 42.66,
+   "hidden": false,
+   "name": "黒柳浩孝",
+   "class": "B1",
+   "ride_list": [
+    {
+     "date": "2026-12-01",
+     "race": 4,
+     "boat": 1,
+     "entrance": "1",
+     "ex": 6.72,
+     "ex_rank": 1,
+     "pos": "1",
+     "sanrentan": [
+      "1-3-2",
+      1900
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "race": 8,
+     "boat": 5,
+     "entrance": "5",
+     "ex": 6.76,
+     "ex_rank": 3,
+     "pos": "4",
+     "sanrentan": [
+      "1-2-3",
+      710
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "race": 8,
+     "boat": 6,
+     "entrance": "6",
+     "ex": 6.77,
+     "ex_rank": 1,
+     "pos": "1",
+     "sanrentan": [
+      "6-1-5",
+      15920
+     ]
+    }
+   ],
+   "rides": 3,
+   "ex_top2": 2,
+   "top2": 2,
+   "wins": 2,
+   "ex_top2_pct": 66.7,
+   "top2_pct": 66.7,
+   "wins_pct": 66.7
+  },
+  {
+   "rank": 6,
+   "motor": "51",
+   "motor_2r_today": "38.03",
+   "motor_2r_json": 39.39,
+   "hidden": false,
+   "name": "村上彰一",
+   "class": "B1",
+   "ride_list": [
+    {
+     "date": "2026-12-01",
+     "race": 5,
+     "boat": 3,
+     "entrance": "3",
+     "ex": 6.74,
+     "ex_rank": 1,
+     "pos": "2",
+     "sanrentan": [
+      "1-3-6",
+      1350
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "race": 3,
+     "boat": 5,
+     "entrance": "6",
+     "ex": 6.77,
+     "ex_rank": 2,
+     "pos": "3",
+     "sanrentan": [
+      "1-2-5",
+      2470
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "race": 12,
+     "boat": 4,
+     "entrance": "4",
+     "ex": 6.77,
+     "ex_rank": 1,
+     "pos": "5",
+     "sanrentan": [
+      "1-5-6",
+      1900
+     ]
+    }
+   ],
+   "rides": 3,
+   "ex_top2": 3,
+   "top2": 1,
+   "wins": 0,
+   "ex_top2_pct": 100.0,
+   "top2_pct": 33.3,
+   "wins_pct": 0.0
+  },
+  {
+   "rank": 7,
+   "motor": "64",
+   "motor_2r_today": "45.26",
+   "motor_2r_json": 46.27,
+   "hidden": false,
+   "name": "深澤達徳",
+   "class": "B1",
+   "ride_list": [
+    {
+     "date": "2026-12-01",
+     "race": 2,
+     "boat": 4,
+     "entrance": "4",
+     "ex": 6.8,
+     "ex_rank": 2,
+     "pos": "3",
+     "sanrentan": [
+      "1-2-4",
+      1930
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "race": 7,
+     "boat": 6,
+     "entrance": "6",
+     "ex": 6.83,
+     "ex_rank": 3,
+     "pos": "5",
+     "sanrentan": [
+      "4-2-3",
+      11680
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "race": 4,
+     "boat": 1,
+     "entrance": "1",
+     "ex": 6.75,
+     "ex_rank": 1,
+     "pos": "1",
+     "sanrentan": [
+      "1-4-2",
+      1530
+     ]
+    }
+   ],
+   "rides": 3,
+   "ex_top2": 2,
+   "top2": 1,
+   "wins": 1,
+   "ex_top2_pct": 66.7,
+   "top2_pct": 33.3,
+   "wins_pct": 33.3
+  },
+  {
+   "rank": 8,
+   "motor": "30",
+   "motor_2r_today": null,
+   "motor_2r_json": 25.37,
+   "hidden": true,
+   "name": null,
+   "class": null,
+   "ride_list": [],
+   "rides": 0,
+   "ex_top2": 0,
+   "top2": 0,
+   "wins": 0,
+   "ex_top2_pct": null,
+   "top2_pct": null,
+   "wins_pct": null
+  },
+  {
+   "rank": 9,
+   "motor": "13",
+   "motor_2r_today": null,
+   "motor_2r_json": 25.76,
+   "hidden": true,
+   "name": null,
+   "class": null,
+   "ride_list": [],
+   "rides": 0,
+   "ex_top2": 0,
+   "top2": 0,
+   "wins": 0,
+   "ex_top2_pct": null,
+   "top2_pct": null,
+   "wins_pct": null
+  },
+  {
+   "rank": 10,
+   "motor": "24",
+   "motor_2r_today": "42.86",
+   "motor_2r_json": 42.75,
+   "hidden": false,
+   "name": "竹間隆晟",
+   "class": "A1",
+   "ride_list": [
+    {
+     "date": "2026-12-01",
+     "race": 8,
+     "boat": 3,
+     "entrance": "3",
+     "ex": 6.79,
+     "ex_rank": 4,
+     "pos": "3",
+     "sanrentan": [
+      "1-2-3",
+      710
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "race": 12,
+     "boat": 1,
+     "entrance": "1",
+     "ex": 6.78,
+     "ex_rank": 3,
+     "pos": "1",
+     "sanrentan": [
+      "1-2-4",
+      730
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "race": 9,
+     "boat": 5,
+     "entrance": "5",
+     "ex": 6.8,
+     "ex_rank": 3,
+     "pos": "2",
+     "sanrentan": [
+      "1-5-2",
+      870
+     ]
+    }
+   ],
+   "rides": 3,
+   "ex_top2": 0,
+   "top2": 2,
+   "wins": 1,
+   "ex_top2_pct": 0.0,
+   "top2_pct": 66.7,
+   "wins_pct": 33.3
+  }
+ ],
+ "today": [
+  {
+   "race": 1,
+   "boat": 4,
+   "name": "藤田俊祐",
+   "class": "B1",
+   "motor": "80",
+   "rank": 2,
+   "motor_2r": "46.98"
+  },
+  {
+   "race": 3,
+   "boat": 2,
+   "name": "黒柳浩孝",
+   "class": "B1",
+   "motor": "20",
+   "rank": 5,
+   "motor_2r": "42.76"
+  },
+  {
+   "race": 4,
+   "boat": 5,
+   "name": "山一鉄也",
+   "class": "A2",
+   "motor": "11",
+   "rank": 4,
+   "motor_2r": "40.00"
+  },
+  {
+   "race": 6,
+   "boat": 2,
+   "name": "竹間隆晟",
+   "class": "A1",
+   "motor": "24",
+   "rank": 10,
+   "motor_2r": "42.86"
+  },
+  {
+   "race": 6,
+   "boat": 6,
+   "name": "藤田俊祐",
+   "class": "B1",
+   "motor": "80",
+   "rank": 2,
+   "motor_2r": "46.98"
+  },
+  {
+   "race": 7,
+   "boat": 2,
+   "name": "村上彰一",
+   "class": "B1",
+   "motor": "51",
+   "rank": 6,
+   "motor_2r": "38.03"
+  },
+  {
+   "race": 7,
+   "boat": 3,
+   "name": "末永祐輝",
+   "class": "A1",
+   "motor": "38",
+   "rank": 1,
+   "motor_2r": "41.33"
+  },
+  {
+   "race": 8,
+   "boat": 2,
+   "name": "深澤達徳",
+   "class": "B1",
+   "motor": "64",
+   "rank": 7,
+   "motor_2r": "45.26"
+  },
+  {
+   "race": 10,
+   "boat": 4,
+   "name": "平田忠則",
+   "class": "A1",
+   "motor": "35",
+   "rank": 3,
+   "motor_2r": "38.00"
+  },
+  {
+   "race": 11,
+   "boat": 2,
+   "name": "山一鉄也",
+   "class": "A2",
+   "motor": "11",
+   "rank": 4,
+   "motor_2r": "40.00"
+  },
+  {
+   "race": 11,
+   "boat": 5,
+   "name": "末永祐輝",
+   "class": "A1",
+   "motor": "38",
+   "rank": 1,
+   "motor_2r": "41.33"
+  },
+  {
+   "race": 12,
+   "boat": 4,
+   "name": "黒柳浩孝",
+   "class": "B1",
+   "motor": "20",
+   "rank": 5,
+   "motor_2r": "42.76"
+  },
+  {
+   "race": 12,
+   "boat": 6,
+   "name": "竹間隆晟",
+   "class": "A1",
+   "motor": "24",
+   "rank": 10,
+   "motor_2r": "42.86"
+  }
+ ],
+ "summary": {
+  "top10": {
+   "rides": 25,
+   "ex_top2": 17,
+   "top2": 13,
+   "wins": 6,
+   "ex_top2_pct": 68.0,
+   "top2_pct": 52.0,
+   "wins_pct": 24.0
+  },
+  "others": {
+   "rides": 119,
+   "ex_top2": 38,
+   "top2": 35,
+   "wins": 18,
+   "ex_top2_pct": 31.9,
+   "top2_pct": 29.4,
+   "wins_pct": 15.1
+  },
+  "all": {
+   "rides": 144,
+   "ex_top2": 55,
+   "top2": 48,
+   "wins": 24,
+   "ex_top2_pct": 38.2,
+   "top2_pct": 33.3,
+   "wins_pct": 16.7
+  }
+ }
+}
