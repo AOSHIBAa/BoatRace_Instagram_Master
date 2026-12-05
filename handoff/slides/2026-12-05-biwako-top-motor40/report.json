@@ -1,9 +1,25 @@
 {
   "slides": [
-    {"file": "s1.png", "size_px": "1122x1402", "attempts": 1},
-    {"file": "s2.png", "size_px": "1122x1402", "attempts": 1},
-    {"file": "s3.png", "size_px": "1122x1402", "attempts": 1},
-    {"file": "s4.png", "size_px": "1122x1402", "attempts": 1}
+    {
+      "file": "s1.png",
+      "size_px": "1122x1402",
+      "attempts": 1
+    },
+    {
+      "file": "s2.png",
+      "size_px": "1122x1402",
+      "attempts": 2
+    },
+    {
+      "file": "s3.png",
+      "size_px": "1122x1402",
+      "attempts": 0
+    },
+    {
+      "file": "s4.png",
+      "size_px": "1072x1467",
+      "attempts": 3
+    }
   ],
-  "notes": "組み込み画像生成ツールで生成。各スライドをexpected.jsonと目視で1文字ずつ照合し、全項目の一致と余分な文字がないことを確認。全4枚とも初回生成を採用。"
+  "notes": "組み込み画像生成ツールでs1.pngを1回、s2.pngを2回、s4.pngを上限の3回作り直し、s3.pngは変更していない。expected.jsonと目視で照合し、s1 T5の「ボ」、s2 T6の「中央値」、s4 T1の「出番」、s4 T13の「12/1〜12/4。」を含め、対象スライドの文字が一致し、余分な文字がないことを確認した。s2は初回出力が1072x1467だったため再生成して1122x1402になった。s4は3回とも画像生成ツールが1072x1467で出力し、試行上限に達したため、文字が正しい3回目を採用した。"
 }
