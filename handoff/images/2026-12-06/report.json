@@ -1,0 +1,26 @@
+{
+  "prompt": "Use case: photorealistic-natural\nAsset type: vertical 4:5 Instagram cover image\nPrimary request: Photorealistic Japanese-style kyotei motorboat racing scene at night under bright stadium floodlights, with distant city lights softly blurred and calm dark water.\nScene/backdrop: Night race venue; top 45% of the frame must remain dark, clean, atmospheric, and uncluttered for later title overlay, but contain no title or graphic.\nSubject: One authentic kyotei racing boat, about 3 meters long, flat, low, and long relative to the racer; light white or pale-grey hull; open single-seat cockpit. The racer crouches or kneels very low, leaning forward with both hands on a small steering wheel, wearing a completely plain full-face helmet and plain racing suit; face invisible. One outboard motor at the stern creates a large white spray plume.\nStyle/medium: high-end photorealistic sports photography, physically credible hull and water, natural stadium lighting.\nComposition/framing: portrait 4:5; boat entirely in the lower half, running straight at full speed; low side angle; spray streams behind it; expansive negative space across the upper 45%.\nLighting/mood: dramatic bright floodlights against deep navy night, controlled highlights, cinematic yet realistic.\nConstraints: The craft MUST read as a Japanese kyotei racing boat, not an offshore powerboat and not an F1 tunnel boat. OPEN cockpit only: no canopy, no roof, no windshield, no windshield bubble. Exactly one racer and one outboard motor. No recognizable real person.\nAvoid: absolutely no text, letters, digits, numbers, logos, brands, watermarks, signage, number plates, emblems, decals, or flags anywhere. No markings on helmet, suit, boat, motor, venue, or background. No additional boats. No enclosed cockpit.",
+  "image_size": {
+    "width": 1122,
+    "height": 1402,
+    "unit": "px"
+  },
+  "verification": {
+    "method": "visual inspection",
+    "result": "pass",
+    "checks": {
+      "no_text_letters_or_numbers": true,
+      "no_logos_or_watermarks": true,
+      "no_flags_signage_or_number_plates": true,
+      "no_recognizable_real_person": true,
+      "kyotei_style_open_cockpit_boat": true,
+      "single_outboard_motor_and_spray": true,
+      "straight_full_speed_low_side_angle": true,
+      "night_race_floodlights_and_blurred_city_lights": true,
+      "boat_in_lower_half": true,
+      "top_45_percent_dark_and_uncluttered": true
+    },
+    "notes": "Confirmed visually that the image contains no text, letters, numbers, logos, watermarks, signage, number plates, or flags. The anonymous racer has a hidden face and plain gear; the low, light-colored kyotei boat has an open cockpit and one stern outboard motor; it runs straight at speed from a low side angle with a large trailing spray plume; the night venue has bright floodlights and softly blurred distant city lights; and the upper 45 percent remains dark and uncluttered."
+  },
+  "sha256": "5aae72d36affba69847c89f2dfae8405c1de370375cf0cd469c7688c0b725c15"
+}
