@@ -1,0 +1,221 @@
+{
+ "venue": "びわこ",
+ "period_start": "2026-04-08",
+ "n_motors": 62,
+ "motor_2r_median": 32.375,
+ "top5": [
+  {
+   "rank": 1,
+   "motor": 40,
+   "starts": 162,
+   "ex_adj": -0.0437,
+   "t": -9.76,
+   "ex_top2": 0.623,
+   "ex_top2_n": 101,
+   "riders": 19,
+   "fast_n": 17,
+   "motor_2r": 43.95,
+   "result_2r": 0.456,
+   "ex_top2_tie_upper": [
+    106,
+    162,
+    65.4
+   ]
+  },
+  {
+   "rank": 2,
+   "motor": 18,
+   "starts": 163,
+   "ex_adj": -0.0186,
+   "t": -4.73,
+   "ex_top2": 0.466,
+   "ex_top2_n": 76,
+   "riders": 18,
+   "fast_n": 16,
+   "motor_2r": 42.31,
+   "result_2r": 0.435,
+   "ex_top2_tie_upper": [
+    81,
+    163,
+    49.7
+   ]
+  },
+  {
+   "rank": 3,
+   "motor": 11,
+   "starts": 159,
+   "ex_adj": -0.0195,
+   "t": -4.58,
+   "ex_top2": 0.453,
+   "ex_top2_n": 72,
+   "riders": 18,
+   "fast_n": 15,
+   "motor_2r": 44.81,
+   "result_2r": 0.456,
+   "ex_top2_tie_upper": [
+    76,
+    159,
+    47.8
+   ]
+  },
+  {
+   "rank": 4,
+   "motor": 17,
+   "starts": 159,
+   "ex_adj": -0.0163,
+   "t": -4.51,
+   "ex_top2": 0.434,
+   "ex_top2_n": 69,
+   "riders": 18,
+   "fast_n": 14,
+   "motor_2r": 32.47,
+   "result_2r": 0.331,
+   "ex_top2_tie_upper": [
+    74,
+    159,
+    46.5
+   ]
+  },
+  {
+   "rank": 5,
+   "motor": 57,
+   "starts": 158,
+   "ex_adj": -0.019,
+   "t": -4.48,
+   "ex_top2": 0.475,
+   "ex_top2_n": 75,
+   "riders": 17,
+   "fast_n": 12,
+   "motor_2r": 42.11,
+   "result_2r": 0.436,
+   "ex_top2_tie_upper": [
+    77,
+    158,
+    48.7
+   ]
+  }
+ ],
+ "ex_adj_rank2to5": [
+  0.0163,
+  0.0195
+ ],
+ "rides": [
+  {
+   "date": "2026-12-01",
+   "race": 1,
+   "boat": 3,
+   "entrance": "3",
+   "name": "大石真央",
+   "ex": 6.58,
+   "ex_rank": 1,
+   "n_ex": 6,
+   "st": "0.18",
+   "pos": "2",
+   "tansho": [
+    "1",
+    100
+   ],
+   "sanrentan": [
+    "1-3-5",
+    760
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "race": 7,
+   "boat": 1,
+   "entrance": "1",
+   "name": "大石真央",
+   "ex": 6.67,
+   "ex_rank": 6,
+   "n_ex": 6,
+   "st": "0.26",
+   "pos": "1",
+   "tansho": [
+    "1",
+    190
+   ],
+   "sanrentan": [
+    "1-2-5",
+    1530
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "race": 4,
+   "boat": 5,
+   "entrance": "5",
+   "name": "大石真央",
+   "ex": 6.65,
+   "ex_rank": 5,
+   "n_ex": 6,
+   "st": "0.12",
+   "pos": "1",
+   "tansho": [
+    "5",
+    800
+   ],
+   "sanrentan": [
+    "5-4-2",
+    19190
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "race": 4,
+   "boat": 4,
+   "entrance": "4",
+   "name": "大石真央",
+   "ex": 6.56,
+   "ex_rank": 4,
+   "n_ex": 6,
+   "st": "0.18",
+   "pos": "2",
+   "tansho": null,
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-04",
+   "race": 11,
+   "boat": 6,
+   "entrance": "6",
+   "name": "大石真央",
+   "ex": 6.63,
+   "ex_rank": 6,
+   "n_ex": 6,
+   "st": "0.23",
+   "pos": "5",
+   "tansho": null,
+   "sanrentan": null
+  }
+ ],
+ "today": [
+  {
+   "race": 3,
+   "boat": 2,
+   "name": "大石真央",
+   "class": "B1",
+   "nat_win": "5.46",
+   "motor_2r": "43.95"
+  },
+  {
+   "race": 9,
+   "boat": 4,
+   "name": "大石真央",
+   "class": "B1",
+   "nat_win": "5.46",
+   "motor_2r": "43.95"
+  }
+ ],
+ "summary": {
+  "rides": 5,
+  "ex_top2": 1,
+  "ex_top1": 1,
+  "top2": 4,
+  "wins": 2
+ },
+ "ex_adj_rank2to5_display": [
+  "0.016",
+  "0.019"
+ ]
+}
