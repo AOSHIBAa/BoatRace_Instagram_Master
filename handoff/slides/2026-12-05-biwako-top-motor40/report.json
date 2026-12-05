@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"file": "s1.png", "size_px": "1122x1402", "attempts": 1},
+    {"file": "s2.png", "size_px": "1122x1402", "attempts": 1},
+    {"file": "s3.png", "size_px": "1122x1402", "attempts": 1},
+    {"file": "s4.png", "size_px": "1122x1402", "attempts": 1}
+  ],
+  "notes": "組み込み画像生成ツールで生成。各スライドをexpected.jsonと目視で1文字ずつ照合し、全項目の一致と余分な文字がないことを確認。全4枚とも初回生成を採用。"
+}
