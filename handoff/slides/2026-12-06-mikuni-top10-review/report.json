@@ -1,0 +1,36 @@
+{
+  "slides": [
+    {
+      "file": "s1.png",
+      "size_px": "1072x1467",
+      "attempts": 3,
+      "text_check": "all T1-T5 matched expected.json character-for-character; no extra text found",
+      "notes": "All three built-in image generation attempts returned 1072x1467 despite explicitly requesting 1122x1402. The first attempt was retained."
+    },
+    {
+      "file": "s2.png",
+      "size_px": "1122x1402",
+      "attempts": 1,
+      "text_check": "all T1-T20 matched expected.json character-for-character; no extra text found"
+    },
+    {
+      "file": "s3.png",
+      "size_px": "1122x1402",
+      "attempts": 1,
+      "text_check": "all T1-T16 matched expected.json character-for-character; no extra text found"
+    },
+    {
+      "file": "s4.png",
+      "size_px": "1122x1402",
+      "attempts": 1,
+      "text_check": "all T1-T45 matched expected.json character-for-character; no extra text found"
+    },
+    {
+      "file": "s5.png",
+      "size_px": "1122x1402",
+      "attempts": 1,
+      "text_check": "all T1-T10 matched expected.json character-for-character; no extra text found"
+    }
+  ],
+  "notes": "Generated with the built-in image generation tool. Text was visually compared against expected.json item by item. s1 reached the three-attempt limit with a persistent output-size mismatch; all other slides satisfy the requested dimensions and text."
+}
