@@ -1,0 +1,26 @@
+{
+  "prompt": "Use case: photorealistic-natural\nAsset type: vertical 4:5 Instagram cover image, 1080x1350 or closest portrait size\nPrimary request: A photorealistic Japanese-style kyotei motorboat racing scene on a coastal course beneath a huge dramatic sky, with strong wind and choppy water. Two or three boats race in a close pack exiting a turn.\nScene/backdrop: open coastal race course, windswept dark clouds and dramatic sky; rough choppy water and natural spray; no buildings or signage.\nSubject: Every boat must be a true Japanese kyotei racing boat, not an offshore powerboat and not an F1 tunnel boat: single-seat racing boat about 3 meters long, flat, low, and long relative to the racer, light-colored white or pale-grey hull; open cockpit with absolutely no canopy, roof, or windshield bubble. Each racer crouches or kneels low inside the open cockpit, leaning forward with both hands on a small steering wheel, wearing a completely plain full-face helmet and completely plain racing suit; faces not visible. Exactly one outboard motor at each stern, with a large white spray plume behind it.\nStyle/medium: highly realistic editorial sports photography, convincing scale and boat anatomy, natural water detail.\nComposition/framing: vertical 4:5. Boats grouped in the lower half while exiting the turn. Keep the top 45% dark, spacious, visually quiet, and uncluttered for later title overlay, but do not render any title.\nLighting/mood: stormy coastal daylight, dramatic and energetic, strong wind.\nText: none.\nConstraints: two or three boats only; all boats follow the same kyotei design rules; no recognizable real person.\nAvoid: absolutely no text, letters, digits, numbers, logos, branding, watermarks, signage, billboards, number plates, lane markers with symbols, or flags anywhere in the image; no canopy, no roof, no windshield bubble; no offshore powerboat; no F1 tunnel boat; no enclosed cockpit; no visible face.",
+  "image_size": {
+    "width": 1122,
+    "height": 1402,
+    "unit": "px"
+  },
+  "verification": {
+    "method": "visual inspection",
+    "result": "pass",
+    "checks": {
+      "no_text_letters_or_numbers": true,
+      "no_logos_or_watermarks": true,
+      "no_flags_signage_or_number_plates": true,
+      "no_recognizable_real_person": true,
+      "two_or_three_kyotei_boats_in_close_pack": true,
+      "open_cockpits_without_canopies_or_windshields": true,
+      "one_outboard_motor_per_boat_with_spray": true,
+      "strong_wind_and_choppy_coastal_water": true,
+      "boats_in_lower_half": true,
+      "top_45_percent_dark_and_uncluttered": true
+    },
+    "notes": "Confirmed visually that the image contains no text, letters, numbers, logos, watermarks, signage, number plates, or flags. It shows three low, light-colored kyotei-style boats in a close pack on choppy coastal water, each with an open cockpit, an anonymous crouching racer whose face is hidden, one stern outboard motor, and a large spray plume. The boats remain in the lower half, while the upper 45 percent is a dark, uncluttered dramatic sky."
+  },
+  "sha256": "a3e1a8135bebdadf6c34bfb3295608622f542f067b39486447ab223df55e4e78"
+}
