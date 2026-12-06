@@ -1,0 +1,1597 @@
+{
+ "venue": "三国",
+ "pre_period": "2026-04-05〜2026-11-20",
+ "pre_races": 1516,
+ "cur_races": 1588,
+ "cur_period_start": "2026-04-05",
+ "n_motors": 60,
+ "motor_2r_median_cur": 34.120000000000005,
+ "days": [
+  "2026-11-21",
+  "2026-11-22",
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26"
+ ],
+ "races_prev_series": 72,
+ "pre_top10": [
+  {
+   "pre_rank": 1,
+   "cur_rank": 2,
+   "motor": "45",
+   "names": [
+    "後藤盛也"
+   ],
+   "classes": [
+    "B1"
+   ],
+   "ride_list": [
+    {
+     "date": "2026-11-21",
+     "race": 2,
+     "boat": 5,
+     "entrance": "5",
+     "ex_rank": 2,
+     "pos": "1",
+     "sanrentan": [
+      "5-3-1",
+      23990
+     ]
+    },
+    {
+     "date": "2026-11-21",
+     "race": 10,
+     "boat": 1,
+     "entrance": "1",
+     "ex_rank": 2,
+     "pos": "",
+     "sanrentan": [
+      "2-5-3",
+      16720
+     ]
+    },
+    {
+     "date": "2026-11-22",
+     "race": 3,
+     "boat": 2,
+     "entrance": "2",
+     "ex_rank": 1,
+     "pos": "1",
+     "sanrentan": [
+      "2-1-3",
+      1160
+     ]
+    },
+    {
+     "date": "2026-11-23",
+     "race": 7,
+     "boat": 6,
+     "entrance": "5",
+     "ex_rank": 1,
+     "pos": "1",
+     "sanrentan": [
+      "6-1-3",
+      66550
+     ]
+    },
+    {
+     "date": "2026-11-23",
+     "race": 11,
+     "boat": 4,
+     "entrance": "5",
+     "ex_rank": 1,
+     "pos": "1",
+     "sanrentan": [
+      "4-2-5",
+      6660
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "race": 2,
+     "boat": 3,
+     "entrance": "3",
+     "ex_rank": 1,
+     "pos": "3",
+     "sanrentan": [
+      "1-2-3",
+      740
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "race": 2,
+     "boat": 4,
+     "entrance": "4",
+     "ex_rank": 1,
+     "pos": "5",
+     "sanrentan": [
+      "1-5-6",
+      16310
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "race": 10,
+     "boat": 3,
+     "entrance": "3",
+     "ex_rank": 2,
+     "pos": "4",
+     "sanrentan": [
+      "2-1-5",
+      2970
+     ]
+    },
+    {
+     "date": "2026-11-26",
+     "race": 2,
+     "boat": 2,
+     "entrance": "2",
+     "ex_rank": 1,
+     "pos": "4",
+     "sanrentan": [
+      "1-5-4",
+      7740
+     ]
+    },
+    {
+     "date": "2026-11-26",
+     "race": 10,
+     "boat": 3,
+     "entrance": "3",
+     "ex_rank": 1,
+     "pos": "5",
+     "sanrentan": [
+      "1-2-6",
+      3110
+     ]
+    }
+   ],
+   "rides": 10,
+   "ex_top2": 10,
+   "top2": 4,
+   "wins": 4,
+   "a1": 0,
+   "boat1": 1,
+   "ex_top2_pct": 100.0,
+   "top2_pct": 40.0,
+   "wins_pct": 40.0,
+   "a1_pct": 0.0,
+   "boat1_pct": 10.0
+  },
+  {
+   "pre_rank": 2,
+   "cur_rank": 1,
+   "motor": "40",
+   "names": [
+    "重成一人"
+   ],
+   "classes": [
+    "A1"
+   ],
+   "ride_list": [
+    {
+     "date": "2026-11-21",
+     "race": 7,
+     "boat": 6,
+     "entrance": "6",
+     "ex_rank": 4,
+     "pos": "4",
+     "sanrentan": [
+      "3-1-4",
+      1100
+     ]
+    },
+    {
+     "date": "2026-11-21",
+     "race": 12,
+     "boat": 3,
+     "entrance": "3",
+     "ex_rank": 2,
+     "pos": "4",
+     "sanrentan": [
+      "1-2-5",
+      2000
+     ]
+    },
+    {
+     "date": "2026-11-22",
+     "race": 5,
+     "boat": 4,
+     "entrance": "6",
+     "ex_rank": 1,
+     "pos": "6",
+     "sanrentan": [
+      "1-3-6",
+      1890
+     ]
+    },
+    {
+     "date": "2026-11-23",
+     "race": 1,
+     "boat": 1,
+     "entrance": "1",
+     "ex_rank": 2,
+     "pos": "1",
+     "sanrentan": [
+      "1-2-5",
+      3200
+     ]
+    },
+    {
+     "date": "2026-11-23",
+     "race": 9,
+     "boat": 5,
+     "entrance": "5",
+     "ex_rank": 1,
+     "pos": "1",
+     "sanrentan": [
+      "5-1-2",
+      5420
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "race": 5,
+     "boat": 3,
+     "entrance": "3",
+     "ex_rank": 1,
+     "pos": "5",
+     "sanrentan": [
+      "2-1-4",
+      4090
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "race": 11,
+     "boat": 2,
+     "entrance": "2",
+     "ex_rank": 3,
+     "pos": "1",
+     "sanrentan": [
+      "2-5-6",
+      13880
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "race": 8,
+     "boat": 1,
+     "entrance": "1",
+     "ex_rank": 4,
+     "pos": "1",
+     "sanrentan": [
+      "1-2-3",
+      1360
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "race": 12,
+     "boat": 5,
+     "entrance": "6",
+     "ex_rank": 3,
+     "pos": "3",
+     "sanrentan": [
+      "4-2-5",
+      24950
+     ]
+    },
+    {
+     "date": "2026-11-26",
+     "race": 4,
+     "boat": 6,
+     "entrance": "6",
+     "ex_rank": 2,
+     "pos": "3",
+     "sanrentan": [
+      "1-2-6",
+      2410
+     ]
+    },
+    {
+     "date": "2026-11-26",
+     "race": 11,
+     "boat": 1,
+     "entrance": "1",
+     "ex_rank": 1,
+     "pos": "1",
+     "sanrentan": [
+      "1-3-2",
+      710
+     ]
+    }
+   ],
+   "rides": 11,
+   "ex_top2": 7,
+   "top2": 5,
+   "wins": 5,
+   "a1": 11,
+   "boat1": 3,
+   "ex_top2_pct": 63.6,
+   "top2_pct": 45.5,
+   "wins_pct": 45.5,
+   "a1_pct": 100.0,
+   "boat1_pct": 27.3
+  },
+  {
+   "pre_rank": 3,
+   "cur_rank": 3,
+   "motor": "55",
+   "names": [
+    "柳沢一"
+   ],
+   "classes": [
+    "A1"
+   ],
+   "ride_list": [
+    {
+     "date": "2026-11-21",
+     "race": 6,
+     "boat": 6,
+     "entrance": "6",
+     "ex_rank": 4,
+     "pos": "2",
+     "sanrentan": [
+      "3-6-5",
+      12600
+     ]
+    },
+    {
+     "date": "2026-11-22",
+     "race": 3,
+     "boat": 3,
+     "entrance": "4",
+     "ex_rank": 2,
+     "pos": "3",
+     "sanrentan": [
+      "2-1-3",
+      1160
+     ]
+    },
+    {
+     "date": "2026-11-22",
+     "race": 11,
+     "boat": 4,
+     "entrance": "4",
+     "ex_rank": 4,
+     "pos": "5",
+     "sanrentan": [
+      "1-2-3",
+      1570
+     ]
+    },
+    {
+     "date": "2026-11-23",
+     "race": 7,
+     "boat": 2,
+     "entrance": "2",
+     "ex_rank": 6,
+     "pos": "6",
+     "sanrentan": [
+      "6-1-3",
+      66550
+     ]
+    },
+    {
+     "date": "2026-11-23",
+     "race": 12,
+     "boat": 5,
+     "entrance": "5",
+     "ex_rank": 3,
+     "pos": "2",
+     "sanrentan": [
+      "3-5-1",
+      13210
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "race": 2,
+     "boat": 1,
+     "entrance": "1",
+     "ex_rank": 5,
+     "pos": "1",
+     "sanrentan": [
+      "1-2-3",
+      740
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "race": 7,
+     "boat": 3,
+     "entrance": "3",
+     "ex_rank": 4,
+     "pos": "4",
+     "sanrentan": [
+      "6-2-4",
+      48660
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "race": 3,
+     "boat": 1,
+     "entrance": "1",
+     "ex_rank": 2,
+     "pos": "4",
+     "sanrentan": [
+      "4-5-2",
+      16950
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "race": 11,
+     "boat": 6,
+     "entrance": "6",
+     "ex_rank": 6,
+     "pos": "4",
+     "sanrentan": [
+      "1-5-3",
+      3950
+     ]
+    },
+    {
+     "date": "2026-11-26",
+     "race": 7,
+     "boat": 4,
+     "entrance": "4",
+     "ex_rank": 5,
+     "pos": "3",
+     "sanrentan": [
+      "1-2-4",
+      820
+     ]
+    },
+    {
+     "date": "2026-11-26",
+     "race": 11,
+     "boat": 3,
+     "entrance": "3",
+     "ex_rank": 5,
+     "pos": "2",
+     "sanrentan": [
+      "1-3-2",
+      710
+     ]
+    }
+   ],
+   "rides": 11,
+   "ex_top2": 2,
+   "top2": 4,
+   "wins": 1,
+   "a1": 11,
+   "boat1": 2,
+   "ex_top2_pct": 18.2,
+   "top2_pct": 36.4,
+   "wins_pct": 9.1,
+   "a1_pct": 100.0,
+   "boat1_pct": 18.2
+  },
+  {
+   "pre_rank": 4,
+   "cur_rank": 4,
+   "motor": "42",
+   "names": [
+    "森野正弘"
+   ],
+   "classes": [
+    "A1"
+   ],
+   "ride_list": [
+    {
+     "date": "2026-11-21",
+     "race": 7,
+     "boat": 3,
+     "entrance": "3",
+     "ex_rank": 1,
+     "pos": "1",
+     "sanrentan": [
+      "3-1-4",
+      1100
+     ]
+    },
+    {
+     "date": "2026-11-21",
+     "race": 11,
+     "boat": 1,
+     "entrance": "1",
+     "ex_rank": 1,
+     "pos": "1",
+     "sanrentan": [
+      "1-3-4",
+      1870
+     ]
+    },
+    {
+     "date": "2026-11-22",
+     "race": 4,
+     "boat": 6,
+     "entrance": "5",
+     "ex_rank": 2,
+     "pos": "3",
+     "sanrentan": [
+      "1-5-6",
+      2200
+     ]
+    },
+    {
+     "date": "2026-11-22",
+     "race": 9,
+     "boat": 2,
+     "entrance": "2",
+     "ex_rank": 3,
+     "pos": "3",
+     "sanrentan": [
+      "1-3-2",
+      1930
+     ]
+    },
+    {
+     "date": "2026-11-23",
+     "race": 2,
+     "boat": 4,
+     "entrance": "4",
+     "ex_rank": 3,
+     "pos": "1",
+     "sanrentan": [
+      "4-6-2",
+      3990
+     ]
+    },
+    {
+     "date": "2026-11-23",
+     "race": 7,
+     "boat": 5,
+     "entrance": "6",
+     "ex_rank": 4,
+     "pos": "4",
+     "sanrentan": [
+      "6-1-3",
+      66550
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "race": 10,
+     "boat": 4,
+     "entrance": "4",
+     "ex_rank": 1,
+     "pos": "1",
+     "sanrentan": [
+      "4-2-3",
+      1910
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "race": 5,
+     "boat": 6,
+     "entrance": "6",
+     "ex_rank": 3,
+     "pos": "2",
+     "sanrentan": [
+      "1-6-5",
+      2070
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "race": 10,
+     "boat": 1,
+     "entrance": "1",
+     "ex_rank": 1,
+     "pos": "2",
+     "sanrentan": [
+      "2-1-5",
+      2970
+     ]
+    },
+    {
+     "date": "2026-11-26",
+     "race": 12,
+     "boat": 4,
+     "entrance": "4",
+     "ex_rank": 5,
+     "pos": "5",
+     "sanrentan": [
+      "1-2-3",
+      1160
+     ]
+    }
+   ],
+   "rides": 10,
+   "ex_top2": 5,
+   "top2": 6,
+   "wins": 4,
+   "a1": 10,
+   "boat1": 2,
+   "ex_top2_pct": 50.0,
+   "top2_pct": 60.0,
+   "wins_pct": 40.0,
+   "a1_pct": 100.0,
+   "boat1_pct": 20.0
+  },
+  {
+   "pre_rank": 5,
+   "cur_rank": 6,
+   "motor": "35",
+   "names": [
+    "島川海輝"
+   ],
+   "classes": [
+    "A2"
+   ],
+   "ride_list": [
+    {
+     "date": "2026-11-21",
+     "race": 2,
+     "boat": 6,
+     "entrance": "6",
+     "ex_rank": 4,
+     "pos": "4",
+     "sanrentan": [
+      "5-3-1",
+      23990
+     ]
+    },
+    {
+     "date": "2026-11-21",
+     "race": 6,
+     "boat": 2,
+     "entrance": "2",
+     "ex_rank": 2,
+     "pos": "6",
+     "sanrentan": [
+      "3-6-5",
+      12600
+     ]
+    },
+    {
+     "date": "2026-11-22",
+     "race": 5,
+     "boat": 5,
+     "entrance": "4",
+     "ex_rank": 4,
+     "pos": "4",
+     "sanrentan": [
+      "1-3-6",
+      1890
+     ]
+    },
+    {
+     "date": "2026-11-23",
+     "race": 3,
+     "boat": 1,
+     "entrance": "1",
+     "ex_rank": 2,
+     "pos": "5",
+     "sanrentan": [
+      "3-5-6",
+      6960
+     ]
+    },
+    {
+     "date": "2026-11-23",
+     "race": 12,
+     "boat": 4,
+     "entrance": "4",
+     "ex_rank": 4,
+     "pos": "4",
+     "sanrentan": [
+      "3-5-1",
+      13210
+     ]
+    }
+   ],
+   "rides": 5,
+   "ex_top2": 2,
+   "top2": 0,
+   "wins": 0,
+   "a1": 0,
+   "boat1": 1,
+   "ex_top2_pct": 40.0,
+   "top2_pct": 0.0,
+   "wins_pct": 0.0,
+   "a1_pct": 0.0,
+   "boat1_pct": 20.0
+  },
+  {
+   "pre_rank": 6,
+   "cur_rank": 7,
+   "motor": "48",
+   "names": [
+    "真庭明志"
+   ],
+   "classes": [
+    "A2"
+   ],
+   "ride_list": [
+    {
+     "date": "2026-11-21",
+     "race": 1,
+     "boat": 4,
+     "entrance": "4",
+     "ex_rank": 1,
+     "pos": "5",
+     "sanrentan": [
+      "1-5-6",
+      4180
+     ]
+    },
+    {
+     "date": "2026-11-21",
+     "race": 8,
+     "boat": 5,
+     "entrance": "5",
+     "ex_rank": 6,
+     "pos": "6",
+     "sanrentan": [
+      "2-1-3",
+      800
+     ]
+    },
+    {
+     "date": "2026-11-22",
+     "race": 3,
+     "boat": 1,
+     "entrance": "1",
+     "ex_rank": 2,
+     "pos": "2",
+     "sanrentan": [
+      "2-1-3",
+      1160
+     ]
+    },
+    {
+     "date": "2026-11-22",
+     "race": 9,
+     "boat": 3,
+     "entrance": "3",
+     "ex_rank": 1,
+     "pos": "2",
+     "sanrentan": [
+      "1-3-2",
+      1930
+     ]
+    },
+    {
+     "date": "2026-11-23",
+     "race": 5,
+     "boat": 6,
+     "entrance": "6",
+     "ex_rank": 4,
+     "pos": "2",
+     "sanrentan": [
+      "1-6-5",
+      17580
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "race": 2,
+     "boat": 2,
+     "entrance": "2",
+     "ex_rank": 3,
+     "pos": "2",
+     "sanrentan": [
+      "1-2-3",
+      740
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "race": 11,
+     "boat": 5,
+     "entrance": "5",
+     "ex_rank": 5,
+     "pos": "2",
+     "sanrentan": [
+      "2-5-6",
+      13880
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "race": 2,
+     "boat": 1,
+     "entrance": "1",
+     "ex_rank": 3,
+     "pos": "1",
+     "sanrentan": [
+      "1-5-6",
+      16310
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "race": 10,
+     "boat": 6,
+     "entrance": "6",
+     "ex_rank": 4,
+     "pos": "5",
+     "sanrentan": [
+      "2-1-5",
+      2970
+     ]
+    },
+    {
+     "date": "2026-11-26",
+     "race": 6,
+     "boat": 3,
+     "entrance": "3",
+     "ex_rank": 2,
+     "pos": "4",
+     "sanrentan": [
+      "6-1-2",
+      51510
+     ]
+    },
+    {
+     "date": "2026-11-26",
+     "race": 11,
+     "boat": 4,
+     "entrance": "4",
+     "ex_rank": 4,
+     "pos": "4",
+     "sanrentan": [
+      "1-3-2",
+      710
+     ]
+    }
+   ],
+   "rides": 11,
+   "ex_top2": 4,
+   "top2": 6,
+   "wins": 1,
+   "a1": 0,
+   "boat1": 2,
+   "ex_top2_pct": 36.4,
+   "top2_pct": 54.5,
+   "wins_pct": 9.1,
+   "a1_pct": 0.0,
+   "boat1_pct": 18.2
+  },
+  {
+   "pre_rank": 7,
+   "cur_rank": 5,
+   "motor": "52",
+   "names": [
+    "安東幸治"
+   ],
+   "classes": [
+    "A2"
+   ],
+   "ride_list": [
+    {
+     "date": "2026-11-21",
+     "race": 2,
+     "boat": 1,
+     "entrance": "1",
+     "ex_rank": 2,
+     "pos": "3",
+     "sanrentan": [
+      "5-3-1",
+      23990
+     ]
+    },
+    {
+     "date": "2026-11-21",
+     "race": 8,
+     "boat": 3,
+     "entrance": "3",
+     "ex_rank": 3,
+     "pos": "3",
+     "sanrentan": [
+      "2-1-3",
+      800
+     ]
+    },
+    {
+     "date": "2026-11-22",
+     "race": 7,
+     "boat": 4,
+     "entrance": "5",
+     "ex_rank": 5,
+     "pos": "3",
+     "sanrentan": [
+      "3-1-4",
+      1200
+     ]
+    },
+    {
+     "date": "2026-11-22",
+     "race": 12,
+     "boat": 6,
+     "entrance": "6",
+     "ex_rank": 3,
+     "pos": "6",
+     "sanrentan": [
+      "1-2-5",
+      4680
+     ]
+    },
+    {
+     "date": "2026-11-23",
+     "race": 6,
+     "boat": 5,
+     "entrance": "6",
+     "ex_rank": 4,
+     "pos": "5",
+     "sanrentan": [
+      "4-1-2",
+      2590
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "race": 8,
+     "boat": 2,
+     "entrance": "2",
+     "ex_rank": 4,
+     "pos": "6",
+     "sanrentan": [
+      "6-5-1",
+      14650
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "race": 5,
+     "boat": 2,
+     "entrance": "2",
+     "ex_rank": 5,
+     "pos": "5",
+     "sanrentan": [
+      "1-6-5",
+      2070
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "race": 9,
+     "boat": 5,
+     "entrance": "5",
+     "ex_rank": 4,
+     "pos": "4",
+     "sanrentan": [
+      "2-3-4",
+      5570
+     ]
+    },
+    {
+     "date": "2026-11-26",
+     "race": 9,
+     "boat": 3,
+     "entrance": "3",
+     "ex_rank": 4,
+     "pos": "4",
+     "sanrentan": [
+      "1-2-5",
+      4050
+     ]
+    }
+   ],
+   "rides": 9,
+   "ex_top2": 1,
+   "top2": 0,
+   "wins": 0,
+   "a1": 0,
+   "boat1": 1,
+   "ex_top2_pct": 11.1,
+   "top2_pct": 0.0,
+   "wins_pct": 0.0,
+   "a1_pct": 0.0,
+   "boat1_pct": 11.1
+  },
+  {
+   "pre_rank": 8,
+   "cur_rank": 8,
+   "motor": "51",
+   "names": [
+    "金山立樹"
+   ],
+   "classes": [
+    "B1"
+   ],
+   "ride_list": [
+    {
+     "date": "2026-11-21",
+     "race": 6,
+     "boat": 3,
+     "entrance": "3",
+     "ex_rank": 3,
+     "pos": "1",
+     "sanrentan": [
+      "3-6-5",
+      12600
+     ]
+    },
+    {
+     "date": "2026-11-21",
+     "race": 11,
+     "boat": 6,
+     "entrance": "6",
+     "ex_rank": 3,
+     "pos": "6",
+     "sanrentan": [
+      "1-3-4",
+      1870
+     ]
+    },
+    {
+     "date": "2026-11-22",
+     "race": 4,
+     "boat": 4,
+     "entrance": "6",
+     "ex_rank": 4,
+     "pos": "6",
+     "sanrentan": [
+      "1-5-6",
+      2200
+     ]
+    },
+    {
+     "date": "2026-11-23",
+     "race": 1,
+     "boat": 2,
+     "entrance": "2",
+     "ex_rank": 2,
+     "pos": "2",
+     "sanrentan": [
+      "1-2-5",
+      3200
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "race": 7,
+     "boat": 1,
+     "entrance": "1",
+     "ex_rank": 3,
+     "pos": "6",
+     "sanrentan": [
+      "6-2-4",
+      48660
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "race": 12,
+     "boat": 5,
+     "entrance": "6",
+     "ex_rank": 4,
+     "pos": "6",
+     "sanrentan": [
+      "1-4-2",
+      930
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "race": 6,
+     "boat": 4,
+     "entrance": "5",
+     "ex_rank": 3,
+     "pos": "4",
+     "sanrentan": [
+      "1-2-3",
+      1070
+     ]
+    },
+    {
+     "date": "2026-11-26",
+     "race": 3,
+     "boat": 3,
+     "entrance": "3",
+     "ex_rank": 2,
+     "pos": "2",
+     "sanrentan": [
+      "2-3-1",
+      28720
+     ]
+    },
+    {
+     "date": "2026-11-26",
+     "race": 9,
+     "boat": 4,
+     "entrance": "4",
+     "ex_rank": 2,
+     "pos": "",
+     "sanrentan": [
+      "1-2-5",
+      4050
+     ]
+    }
+   ],
+   "rides": 9,
+   "ex_top2": 3,
+   "top2": 3,
+   "wins": 1,
+   "a1": 0,
+   "boat1": 1,
+   "ex_top2_pct": 33.3,
+   "top2_pct": 33.3,
+   "wins_pct": 11.1,
+   "a1_pct": 0.0,
+   "boat1_pct": 11.1
+  },
+  {
+   "pre_rank": 9,
+   "cur_rank": 9,
+   "motor": "53",
+   "names": [
+    "渡辺空依"
+   ],
+   "classes": [
+    "B1"
+   ],
+   "ride_list": [
+    {
+     "date": "2026-11-21",
+     "race": 1,
+     "boat": 5,
+     "entrance": "5",
+     "ex_rank": 2,
+     "pos": "2",
+     "sanrentan": [
+      "1-5-6",
+      4180
+     ]
+    },
+    {
+     "date": "2026-11-21",
+     "race": 6,
+     "boat": 1,
+     "entrance": "1",
+     "ex_rank": 1,
+     "pos": "5",
+     "sanrentan": [
+      "3-6-5",
+      12600
+     ]
+    },
+    {
+     "date": "2026-11-22",
+     "race": 5,
+     "boat": 3,
+     "entrance": "3",
+     "ex_rank": 2,
+     "pos": "2",
+     "sanrentan": [
+      "1-3-6",
+      1890
+     ]
+    },
+    {
+     "date": "2026-11-23",
+     "race": 4,
+     "boat": 4,
+     "entrance": "3",
+     "ex_rank": 2,
+     "pos": "5",
+     "sanrentan": [
+      "1-3-5",
+      4990
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "race": 2,
+     "boat": 6,
+     "entrance": "6",
+     "ex_rank": 2,
+     "pos": "5",
+     "sanrentan": [
+      "1-2-3",
+      740
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "race": 6,
+     "boat": 2,
+     "entrance": "2",
+     "ex_rank": 1,
+     "pos": "5",
+     "sanrentan": [
+      "1-4-5",
+      1460
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "race": 4,
+     "boat": 6,
+     "entrance": "6",
+     "ex_rank": 1,
+     "pos": "3",
+     "sanrentan": [
+      "1-2-6",
+      15700
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "race": 9,
+     "boat": 2,
+     "entrance": "2",
+     "ex_rank": 1,
+     "pos": "1",
+     "sanrentan": [
+      "2-3-4",
+      5570
+     ]
+    },
+    {
+     "date": "2026-11-26",
+     "race": 6,
+     "boat": 4,
+     "entrance": "4",
+     "ex_rank": 1,
+     "pos": "5",
+     "sanrentan": [
+      "6-1-2",
+      51510
+     ]
+    }
+   ],
+   "rides": 9,
+   "ex_top2": 9,
+   "top2": 3,
+   "wins": 1,
+   "a1": 0,
+   "boat1": 1,
+   "ex_top2_pct": 100.0,
+   "top2_pct": 33.3,
+   "wins_pct": 11.1,
+   "a1_pct": 0.0,
+   "boat1_pct": 11.1
+  },
+  {
+   "pre_rank": 10,
+   "cur_rank": 10,
+   "motor": "57",
+   "names": [
+    "花田和明"
+   ],
+   "classes": [
+    "B1"
+   ],
+   "ride_list": [
+    {
+     "date": "2026-11-21",
+     "race": 1,
+     "boat": 3,
+     "entrance": "3",
+     "ex_rank": 2,
+     "pos": "6",
+     "sanrentan": [
+      "1-5-6",
+      4180
+     ]
+    },
+    {
+     "date": "2026-11-21",
+     "race": 7,
+     "boat": 1,
+     "entrance": "1",
+     "ex_rank": 2,
+     "pos": "2",
+     "sanrentan": [
+      "3-1-4",
+      1100
+     ]
+    },
+    {
+     "date": "2026-11-22",
+     "race": 7,
+     "boat": 6,
+     "entrance": "3",
+     "ex_rank": 1,
+     "pos": "5",
+     "sanrentan": [
+      "3-1-4",
+      1200
+     ]
+    },
+    {
+     "date": "2026-11-23",
+     "race": 8,
+     "boat": 2,
+     "entrance": "2",
+     "ex_rank": 4,
+     "pos": "4",
+     "sanrentan": [
+      "1-3-5",
+      720
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "race": 4,
+     "boat": 5,
+     "entrance": "5",
+     "ex_rank": 2,
+     "pos": "6",
+     "sanrentan": [
+      "1-2-3",
+      1820
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "race": 8,
+     "boat": 4,
+     "entrance": "4",
+     "ex_rank": 3,
+     "pos": "5",
+     "sanrentan": [
+      "6-5-1",
+      14650
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "race": 9,
+     "boat": 4,
+     "entrance": "4",
+     "ex_rank": 3,
+     "pos": "3",
+     "sanrentan": [
+      "2-3-4",
+      5570
+     ]
+    },
+    {
+     "date": "2026-11-26",
+     "race": 1,
+     "boat": 4,
+     "entrance": "4",
+     "ex_rank": 1,
+     "pos": "2",
+     "sanrentan": [
+      "1-4-6",
+      1890
+     ]
+    },
+    {
+     "date": "2026-11-26",
+     "race": 8,
+     "boat": 3,
+     "entrance": "3",
+     "ex_rank": 2,
+     "pos": "2",
+     "sanrentan": [
+      "1-3-2",
+      2200
+     ]
+    }
+   ],
+   "rides": 9,
+   "ex_top2": 6,
+   "top2": 3,
+   "wins": 0,
+   "a1": 0,
+   "boat1": 1,
+   "ex_top2_pct": 66.7,
+   "top2_pct": 33.3,
+   "wins_pct": 0.0,
+   "a1_pct": 0.0,
+   "boat1_pct": 11.1
+  }
+ ],
+ "summary": {
+  "top10": {
+   "rides": 94,
+   "ex_top2": 49,
+   "top2": 34,
+   "wins": 17,
+   "a1": 32,
+   "boat1": 15,
+   "ex_top2_pct": 52.1,
+   "top2_pct": 36.2,
+   "wins_pct": 18.1,
+   "a1_pct": 34.0,
+   "boat1_pct": 16.0
+  },
+  "others": {
+   "rides": 338,
+   "ex_top2": 118,
+   "top2": 110,
+   "wins": 55,
+   "a1": 91,
+   "boat1": 57,
+   "ex_top2_pct": 34.9,
+   "top2_pct": 32.5,
+   "wins_pct": 16.3,
+   "a1_pct": 26.9,
+   "boat1_pct": 16.9
+  },
+  "all": {
+   "rides": 432,
+   "ex_top2": 167,
+   "top2": 144,
+   "wins": 72,
+   "a1": 123,
+   "boat1": 72,
+   "ex_top2_pct": 38.7,
+   "top2_pct": 33.3,
+   "wins_pct": 16.7,
+   "a1_pct": 28.5,
+   "boat1_pct": 16.7
+  }
+ },
+ "today_top10": [
+  {
+   "race": 4,
+   "boat": 3,
+   "name": "桑原啓",
+   "class": "B1",
+   "motor": "35",
+   "rank": 6,
+   "motor_2r": "44.83"
+  },
+  {
+   "race": 5,
+   "boat": 5,
+   "name": "岩崎正哉",
+   "class": "A2",
+   "motor": "57",
+   "rank": 10,
+   "motor_2r": "41.57"
+  },
+  {
+   "race": 6,
+   "boat": 4,
+   "name": "森定晃史",
+   "class": "A2",
+   "motor": "52",
+   "rank": 5,
+   "motor_2r": "36.42"
+  },
+  {
+   "race": 8,
+   "boat": 1,
+   "name": "谷川将太",
+   "class": "B1",
+   "motor": "55",
+   "rank": 3,
+   "motor_2r": "32.96"
+  },
+  {
+   "race": 8,
+   "boat": 6,
+   "name": "松本博昭",
+   "class": "A2",
+   "motor": "51",
+   "rank": 8,
+   "motor_2r": "35.47"
+  },
+  {
+   "race": 9,
+   "boat": 2,
+   "name": "岩崎正哉",
+   "class": "A2",
+   "motor": "57",
+   "rank": 10,
+   "motor_2r": "41.57"
+  },
+  {
+   "race": 9,
+   "boat": 4,
+   "name": "本部めぐみ",
+   "class": "B1",
+   "motor": "48",
+   "rank": 7,
+   "motor_2r": "34.57"
+  }
+ ],
+ "cur_top10": [
+  {
+   "rank": 1,
+   "motor": "40",
+   "pre_rank": 2,
+   "in_use": false,
+   "motor_2r": 44.83,
+   "hidden": false,
+   "ex_top2": 0.665,
+   "starts": 161
+  },
+  {
+   "rank": 2,
+   "motor": "45",
+   "pre_rank": 1,
+   "in_use": false,
+   "motor_2r": 35.26,
+   "hidden": false,
+   "ex_top2": 0.579,
+   "starts": 164
+  },
+  {
+   "rank": 3,
+   "motor": "55",
+   "pre_rank": 3,
+   "in_use": true,
+   "motor_2r": 32.96,
+   "hidden": true,
+   "ex_top2": 0.582,
+   "starts": 165
+  },
+  {
+   "rank": 4,
+   "motor": "42",
+   "pre_rank": 4,
+   "in_use": false,
+   "motor_2r": 43.45,
+   "hidden": false,
+   "ex_top2": 0.582,
+   "starts": 158
+  },
+  {
+   "rank": 5,
+   "motor": "52",
+   "pre_rank": 7,
+   "in_use": true,
+   "motor_2r": 36.42,
+   "hidden": false,
+   "ex_top2": 0.416,
+   "starts": 154
+  },
+  {
+   "rank": 6,
+   "motor": "35",
+   "pre_rank": 5,
+   "in_use": true,
+   "motor_2r": 44.83,
+   "hidden": false,
+   "ex_top2": 0.517,
+   "starts": 149
+  },
+  {
+   "rank": 7,
+   "motor": "48",
+   "pre_rank": 6,
+   "in_use": true,
+   "motor_2r": 34.57,
+   "hidden": false,
+   "ex_top2": 0.364,
+   "starts": 173
+  },
+  {
+   "rank": 8,
+   "motor": "51",
+   "pre_rank": 8,
+   "in_use": true,
+   "motor_2r": 35.47,
+   "hidden": false,
+   "ex_top2": 0.523,
+   "starts": 155
+  },
+  {
+   "rank": 9,
+   "motor": "53",
+   "pre_rank": 9,
+   "in_use": false,
+   "motor_2r": 35.26,
+   "hidden": false,
+   "ex_top2": 0.475,
+   "starts": 162
+  },
+  {
+   "rank": 10,
+   "motor": "57",
+   "pre_rank": 10,
+   "in_use": true,
+   "motor_2r": 41.57,
+   "hidden": false,
+   "ex_top2": 0.469,
+   "starts": 147
+  }
+ ],
+ "n_motors_used_today": 45
+}
