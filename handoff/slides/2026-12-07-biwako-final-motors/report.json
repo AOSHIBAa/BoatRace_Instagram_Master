@@ -1,0 +1,33 @@
+{
+  "slides": [
+    {
+      "file": "s1.png",
+      "size_px": "1122x1402",
+      "attempts": 1,
+      "text_check": "matched expected.json character-for-character",
+      "extra_text": false
+    },
+    {
+      "file": "s2.png",
+      "size_px": "1122x1402",
+      "attempts": 1,
+      "text_check": "matched expected.json character-for-character",
+      "extra_text": false
+    },
+    {
+      "file": "s3.png",
+      "size_px": "1122x1402",
+      "attempts": 2,
+      "text_check": "matched expected.json character-for-character",
+      "extra_text": false
+    },
+    {
+      "file": "s4.png",
+      "size_px": "1122x1402",
+      "attempts": 2,
+      "text_check": "matched expected.json character-for-character",
+      "extra_text": false
+    }
+  ],
+  "notes": "Built-in image generation tool used. Each final image was visually checked item by item against expected.json. The first s3 and s4 outputs were 1072x1467, so each was regenerated once; the adopted second outputs are exactly 1122x1402. All final text items match, no forbidden or additional text was observed, and the s1 background preserves the supplied cover scene."
+}
