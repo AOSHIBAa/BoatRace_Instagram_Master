@@ -1,0 +1,27 @@
+{
+  "prompt": "Use case: photorealistic-natural\nAsset type: vertical Instagram cover image, 4:5 portrait (1080x1350 or closest)\nPrimary request: A photorealistic Japanese-style kyotei motorboat racing scene on a coastal course with a huge dramatic sky, strong wind, and choppy water.\nScene/backdrop: Open coastal race course under a dark dramatic windblown sky; rough, choppy water. Keep the top 45% dark, simple, and uncluttered as negative space for a title to be overlaid later.\nSubject: One authentic Japanese kyotei racing boat running straight at full speed, seen from a low side angle. The boat is a single-seat racing hydroplane about 3 meters long, flat, low, and long relative to the racer, with a light white or pale-grey hull. It has an OPEN cockpit: absolutely no canopy, roof, windshield, or bubble. The racer crouches or kneels very low inside the open cockpit, leaning forward with both hands on a small steering wheel. The racer wears a completely plain full-face helmet and plain racing suit; face is not visible. One outboard motor is mounted at the stern, producing a large white spray plume trailing behind.\nStyle/medium: High-end photorealistic sports photography, natural textures, realistic scale and anatomy, crisp subject with energetic water spray.\nComposition/framing: Portrait 4:5. Boat entirely in the lower half, low side camera angle, strong sense of straight-line speed, spray trailing behind. Top 45% reserved as dark uncluttered sky.\nLighting/mood: Dramatic overcast coastal light, powerful wind, tense and cinematic but realistic.\nText: none.\nConstraints: Must unmistakably look like an authentic Japanese kyotei racing boat, not an offshore powerboat and not an F1 tunnel boat. Exactly one single-seat boat, one racer, one stern outboard motor. Racer must be non-recognizable.\nAvoid: absolutely no text, letters, numbers, logos, brands, watermarks, signage, number plates, flags, emblems, decals, readable markings, recognizable real people, enclosed cockpit, canopy, roof, windshield bubble, offshore powerboat styling, F1 tunnel boat styling, multiple boats.",
+  "image_size": {
+    "width": 1122,
+    "height": 1402,
+    "unit": "px"
+  },
+  "verification": {
+    "method": "visual inspection",
+    "result": "pass",
+    "checks": {
+      "no_text_letters_or_numbers": true,
+      "no_logos_or_watermarks": true,
+      "no_flags_signage_or_number_plates": true,
+      "no_recognizable_real_person": true,
+      "single_authentic_kyotei_racing_boat": true,
+      "open_cockpit_without_canopy_roof_or_windshield": true,
+      "crouching_racer_with_hidden_face": true,
+      "one_stern_outboard_motor_with_large_spray_plume": true,
+      "strong_wind_and_choppy_coastal_water": true,
+      "boat_in_lower_half": true,
+      "top_45_percent_dark_and_uncluttered": true
+    },
+    "notes": "Confirmed visually that the image contains no text, letters, numbers, logos, watermarks, signage, number plates, or flags. It shows one low, light-colored Japanese kyotei-style racing boat running straight at speed on choppy coastal water, with an open cockpit, an anonymous crouching racer whose face is hidden, one stern outboard motor, and a large trailing spray plume. The boat remains in the lower half, while the upper 45 percent is a dark, uncluttered dramatic sky."
+  },
+  "sha256": "1569a9ec01a3f1e0351cebc5f843d35457d43fb71d7441ff36dcb174b7201d41"
+}
