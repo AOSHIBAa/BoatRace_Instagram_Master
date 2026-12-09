@@ -1,0 +1,30 @@
+{
+  "prompt": "Use case: photorealistic-natural\nAsset type: vertical Instagram cover image, 4:5 portrait (1080x1350 or closest)\nPrimary request: A photorealistic Japanese kyotei motorboat racing scene at a coastal course under a huge dramatic sky, with strong wind and choppy water. Two or three boats race in a close pack while exiting a turn.\nScene/backdrop: Windswept coastal racecourse, dark dramatic cloud-filled sky, turbulent choppy water; no visible signage or marked structures.\nSubject: Every boat is a true Japanese kyotei racing boat: about 3 meters long, flat, low, and long relative to the racer, light white or pale-grey hull, open cockpit with absolutely no canopy, roof, or windshield bubble. Each has one racer crouching or kneeling very low, leaning forward, both hands on a small steering wheel; plain full-face helmet and plain racing suit, face fully hidden. Exactly one outboard motor on each stern, with a large white spray plume.\nComposition/framing: Vertical 4:5 portrait. Boats occupy the lower half. Two or three boats form a close pack exiting the turn, all following identical kyotei design rules. Keep the top 45 percent dark, clean, and visually uncluttered as negative space for later title overlay.\nStyle/medium: Highly realistic editorial sports photography, physically plausible water spray, authentic scale and racing posture.\nLighting/mood: Dramatic stormy coastal daylight, energetic and tense.\nText: none.\nConstraints: No recognizable real person. No closed cockpit. No offshore powerboat. No F1 tunnel boat. No extra engines.\nAvoid: absolutely no text, letters, digits, numbers, logos, branding, watermarks, signage, number plates, flags, banners, emblems, or readable marks anywhere in the image, including on boats, helmets, suits, motors, buoys, shoreline, or background.",
+  "refinement_prompt": "Edit the generated image only to remove every visible or pseudo-visible marking from all three outboard motors and all equipment. The motor housings must be completely plain solid neutral grey with no letters, word-like shapes, digits, logos, symbols, decals, labels, or embossed marks. Also inspect and remove any other text-like marks anywhere. Preserve the same photorealistic coastal kyotei scene, exact composition, three open-cockpit low racing boats, racers, dramatic dark sky, choppy water, lighting, spray, and portrait framing. Absolutely no text, letters, numbers, logos, watermarks, signage, number plates, flags, banners, or emblems anywhere.",
+  "image_size": {
+    "width": 1122,
+    "height": 1402,
+    "unit": "px"
+  },
+  "verification": {
+    "method": "visual inspection",
+    "result": "pass",
+    "checks": {
+      "no_text_letters_or_numbers": true,
+      "no_logos_or_watermarks": true,
+      "no_flags_signage_or_number_plates": true,
+      "no_recognizable_real_person": true,
+      "three_authentic_kyotei_racing_boats": true,
+      "open_cockpits_without_canopies_roofs_or_windshields": true,
+      "crouching_racers_with_hidden_faces": true,
+      "one_plain_stern_outboard_motor_per_boat": true,
+      "large_white_spray_plumes": true,
+      "coastal_course_with_strong_wind_and_choppy_water": true,
+      "close_pack_exiting_the_turn": true,
+      "boats_in_lower_half": true,
+      "top_45_percent_dark_and_uncluttered": true
+    },
+    "notes": "The first generation contained text-like manufacturer markings on the outboard motors, so a refinement pass removed them. The final image was visually inspected and contains no text, letters, numbers, logos, watermarks, signage, number plates, or flags. It shows three low, light-colored Japanese kyotei-style boats in a close pack on a windswept coastal course. All cockpits are open, each anonymous racer crouches low with the face hidden, and each boat has one plain stern outboard motor with a large spray plume. The boats remain in the lower half, while the upper 45 percent is dark and uncluttered."
+  },
+  "sha256": "78df4d0856246e33f571f0651e798e450a0e1c4f79793154cffd9091efcf1f5c"
+}
