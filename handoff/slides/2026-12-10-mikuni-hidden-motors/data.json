@@ -1,0 +1,561 @@
+{
+ "venue": "三国",
+ "period_start": "2026-04-05",
+ "n_motors": 60,
+ "motor_2r_median": 34.120000000000005,
+ "hidden": [
+  {
+   "motor": "55",
+   "rank": 3,
+   "motor_2r": 32.96,
+   "t": -9.77,
+   "starts": 172,
+   "ex_top2_all": 0.581
+  },
+  {
+   "motor": "69",
+   "rank": 13,
+   "motor_2r": 30.64,
+   "t": -4.26,
+   "starts": 164,
+   "ex_top2_all": 0.354
+  },
+  {
+   "motor": "15",
+   "rank": 21,
+   "motor_2r": 27.37,
+   "t": -2.83,
+   "starts": 168,
+   "ex_top2_all": 0.351
+  },
+  {
+   "motor": "66",
+   "rank": 23,
+   "motor_2r": 32.73,
+   "t": -2.58,
+   "starts": 158,
+   "ex_top2_all": 0.297
+  },
+  {
+   "motor": "63",
+   "rank": 24,
+   "motor_2r": 32.0,
+   "t": -2.16,
+   "starts": 167,
+   "ex_top2_all": 0.353
+  }
+ ],
+ "rides": [
+  {
+   "date": "2026-12-06",
+   "race": 5,
+   "boat": 3,
+   "entrance": "3",
+   "name": "森悠稀",
+   "motor": "69",
+   "ex": 6.73,
+   "ex_rank": 1,
+   "n_ex": 6,
+   "pos": "2",
+   "tansho": [
+    "5",
+    670
+   ],
+   "sanrentan": [
+    "5-3-6",
+    5290
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "race": 6,
+   "boat": 6,
+   "entrance": "6",
+   "name": "細川裕子",
+   "motor": "63",
+   "ex": 6.71,
+   "ex_rank": 1,
+   "n_ex": 6,
+   "pos": "5",
+   "tansho": [
+    "1",
+    270
+   ],
+   "sanrentan": [
+    "1-3-2",
+    2530
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "race": 8,
+   "boat": 1,
+   "entrance": "1",
+   "name": "谷川将太",
+   "motor": "55",
+   "ex": 6.72,
+   "ex_rank": 1,
+   "n_ex": 6,
+   "pos": "1",
+   "tansho": [
+    "1",
+    170
+   ],
+   "sanrentan": [
+    "1-2-3",
+    660
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "race": 11,
+   "boat": 2,
+   "entrance": "2",
+   "name": "森悠稀",
+   "motor": "69",
+   "ex": 6.71,
+   "ex_rank": 3,
+   "n_ex": 6,
+   "pos": "2",
+   "tansho": [
+    "4",
+    270
+   ],
+   "sanrentan": [
+    "4-2-1",
+    4540
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "race": 12,
+   "boat": 2,
+   "entrance": "2",
+   "name": "細川裕子",
+   "motor": "63",
+   "ex": 6.75,
+   "ex_rank": 2,
+   "n_ex": 6,
+   "pos": "6",
+   "tansho": [
+    "3",
+    1070
+   ],
+   "sanrentan": [
+    "3-1-4",
+    4210
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "race": 1,
+   "boat": 2,
+   "entrance": "2",
+   "name": "谷川将太",
+   "motor": "55",
+   "ex": 6.75,
+   "ex_rank": 5,
+   "n_ex": 6,
+   "pos": "2",
+   "tansho": [
+    "1",
+    100
+   ],
+   "sanrentan": [
+    "1-2-5",
+    1080
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "race": 4,
+   "boat": 1,
+   "entrance": "1",
+   "name": "細川裕子",
+   "motor": "63",
+   "ex": 6.69,
+   "ex_rank": 1,
+   "n_ex": 6,
+   "pos": "1",
+   "tansho": [
+    "1",
+    140
+   ],
+   "sanrentan": [
+    "1-2-5",
+    1190
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "race": 5,
+   "boat": 5,
+   "entrance": "5",
+   "name": "森悠稀",
+   "motor": "69",
+   "ex": 6.68,
+   "ex_rank": 3,
+   "n_ex": 6,
+   "pos": "6",
+   "tansho": [
+    "4",
+    190
+   ],
+   "sanrentan": [
+    "4-1-2",
+    3160
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "race": 7,
+   "boat": 6,
+   "entrance": "6",
+   "name": "谷川将太",
+   "motor": "55",
+   "ex": 6.67,
+   "ex_rank": 1,
+   "n_ex": 6,
+   "pos": "4",
+   "tansho": [
+    "1",
+    110
+   ],
+   "sanrentan": [
+    "1-3-2",
+    1190
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "race": 10,
+   "boat": 4,
+   "entrance": "4",
+   "name": "森悠稀",
+   "motor": "69",
+   "ex": 6.73,
+   "ex_rank": 4,
+   "n_ex": 6,
+   "pos": "1",
+   "tansho": [
+    "4",
+    480
+   ],
+   "sanrentan": [
+    "4-2-1",
+    25160
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "race": 10,
+   "boat": 5,
+   "entrance": "5",
+   "name": "細川裕子",
+   "motor": "63",
+   "ex": 6.71,
+   "ex_rank": 2,
+   "n_ex": 6,
+   "pos": "4",
+   "tansho": [
+    "4",
+    480
+   ],
+   "sanrentan": [
+    "4-2-1",
+    25160
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "race": 3,
+   "boat": 1,
+   "entrance": "1",
+   "name": "細川裕子",
+   "motor": "63",
+   "ex": 6.77,
+   "ex_rank": 6,
+   "n_ex": 6,
+   "pos": "6",
+   "tansho": [
+    "3",
+    490
+   ],
+   "sanrentan": [
+    "3-4-5",
+    11250
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "race": 5,
+   "boat": 4,
+   "entrance": "4",
+   "name": "谷川将太",
+   "motor": "55",
+   "ex": 6.78,
+   "ex_rank": 2,
+   "n_ex": 6,
+   "pos": "2",
+   "tansho": [
+    "1",
+    120
+   ],
+   "sanrentan": [
+    "1-4-2",
+    1650
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "race": 8,
+   "boat": 4,
+   "entrance": "4",
+   "name": "細川裕子",
+   "motor": "63",
+   "ex": 6.73,
+   "ex_rank": 1,
+   "n_ex": 6,
+   "pos": "3",
+   "tansho": [
+    "3",
+    450
+   ],
+   "sanrentan": [
+    "3-1-4",
+    7010
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "race": 8,
+   "boat": 6,
+   "entrance": "6",
+   "name": "森悠稀",
+   "motor": "69",
+   "ex": 6.78,
+   "ex_rank": 2,
+   "n_ex": 6,
+   "pos": "4",
+   "tansho": [
+    "3",
+    450
+   ],
+   "sanrentan": [
+    "3-1-4",
+    7010
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "race": 11,
+   "boat": 3,
+   "entrance": "3",
+   "name": "谷川将太",
+   "motor": "55",
+   "ex": 6.81,
+   "ex_rank": 2,
+   "n_ex": 6,
+   "pos": "2",
+   "tansho": [
+    "1",
+    210
+   ],
+   "sanrentan": [
+    "1-3-2",
+    2070
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "race": 3,
+   "boat": 5,
+   "entrance": "5",
+   "name": "谷川将太",
+   "motor": "55",
+   "ex": 6.84,
+   "ex_rank": 5,
+   "n_ex": 6,
+   "pos": "5",
+   "tansho": [
+    "1",
+    110
+   ],
+   "sanrentan": [
+    "1-2-4",
+    2110
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "race": 5,
+   "boat": 1,
+   "entrance": "1",
+   "name": "森悠稀",
+   "motor": "69",
+   "ex": 6.81,
+   "ex_rank": 3,
+   "n_ex": 6,
+   "pos": "2",
+   "tansho": [
+    "4",
+    780
+   ],
+   "sanrentan": [
+    "4-1-5",
+    4570
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "race": 6,
+   "boat": 3,
+   "entrance": "3",
+   "name": "細川裕子",
+   "motor": "63",
+   "ex": 6.87,
+   "ex_rank": 1,
+   "n_ex": 6,
+   "pos": "3",
+   "tansho": [
+    "2",
+    300
+   ],
+   "sanrentan": [
+    "2-6-3",
+    11410
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "race": 9,
+   "boat": 4,
+   "entrance": "4",
+   "name": "谷川将太",
+   "motor": "55",
+   "ex": 6.88,
+   "ex_rank": 4,
+   "n_ex": 6,
+   "pos": "5",
+   "tansho": [
+    "3",
+    420
+   ],
+   "sanrentan": [
+    "3-5-2",
+    2830
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "race": 12,
+   "boat": 2,
+   "entrance": "2",
+   "name": "森悠稀",
+   "motor": "69",
+   "ex": 6.88,
+   "ex_rank": 5,
+   "n_ex": 6,
+   "pos": "2",
+   "tansho": [
+    "1",
+    110
+   ],
+   "sanrentan": [
+    "1-2-4",
+    410
+   ]
+  }
+ ],
+ "today": [
+  {
+   "race": 5,
+   "boat": 4,
+   "name": "森悠稀",
+   "class": "A2",
+   "motor": "69",
+   "motor_2r": "30.64"
+  },
+  {
+   "race": 6,
+   "boat": 1,
+   "name": "谷川将太",
+   "class": "B1",
+   "motor": "55",
+   "motor_2r": "32.96"
+  },
+  {
+   "race": 9,
+   "boat": 4,
+   "name": "細川裕子",
+   "class": "A1",
+   "motor": "63",
+   "motor_2r": "32.00"
+  },
+  {
+   "race": 12,
+   "boat": 3,
+   "name": "森悠稀",
+   "class": "A2",
+   "motor": "69",
+   "motor_2r": "30.64"
+  },
+  {
+   "race": 12,
+   "boat": 6,
+   "name": "谷川将太",
+   "class": "B1",
+   "motor": "55",
+   "motor_2r": "32.96"
+  }
+ ],
+ "summary": {
+  "55": {
+   "rides": 7,
+   "ex_top2": 4,
+   "top2": 4,
+   "wins": 1,
+   "names": [
+    "谷川将太"
+   ]
+  },
+  "69": {
+   "rides": 7,
+   "ex_top2": 2,
+   "top2": 5,
+   "wins": 1,
+   "names": [
+    "森悠稀"
+   ]
+  },
+  "15": {
+   "rides": 0,
+   "ex_top2": 0,
+   "top2": 0,
+   "wins": 0,
+   "names": []
+  },
+  "66": {
+   "rides": 0,
+   "ex_top2": 0,
+   "top2": 0,
+   "wins": 0,
+   "names": []
+  },
+  "63": {
+   "rides": 7,
+   "ex_top2": 6,
+   "top2": 1,
+   "wins": 1,
+   "names": [
+    "細川裕子"
+   ]
+  },
+  "all": {
+   "rides": 21,
+   "ex_top2": 12,
+   "top2": 10,
+   "wins": 3
+  }
+ }
+}
