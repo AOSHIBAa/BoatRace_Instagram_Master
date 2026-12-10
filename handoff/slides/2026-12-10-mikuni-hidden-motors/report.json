@@ -1,0 +1,10 @@
+{
+  "slides": [
+    {"file": "s1.png", "size_px": "1122x1402", "attempts": 3},
+    {"file": "s2.png", "size_px": "1122x1402", "attempts": 1},
+    {"file": "s3.png", "size_px": "1122x1402", "attempts": 1},
+    {"file": "s4.png", "size_px": "1122x1402", "attempts": 1},
+    {"file": "s5.png", "size_px": "1122x1402", "attempts": 1}
+  ],
+  "notes": "Built-in image generation tool used for every slide. Each final image was visually checked item by item against expected.json. All final text items match character-for-character, no extra text or forbidden words were found, and all final images are 1122x1402. s1 attempt 1 had the wrong dimensions; attempt 2 corrected the dimensions but differed from the specified label, subtitle, and footer styling; attempt 3 corrected those design details and was adopted. s2-s5 were adopted on the first attempt."
+}
