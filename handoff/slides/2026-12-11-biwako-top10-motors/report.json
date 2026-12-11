@@ -1,0 +1,30 @@
+{
+  "slides": [
+    {
+      "file": "s1.png",
+      "size_px": "1122x1402",
+      "attempts": 1
+    },
+    {
+      "file": "s2.png",
+      "size_px": "1122x1402",
+      "attempts": 1
+    },
+    {
+      "file": "s3.png",
+      "size_px": "1122x1402",
+      "attempts": 1
+    },
+    {
+      "file": "s4.png",
+      "size_px": "1122x1402",
+      "attempts": 2
+    },
+    {
+      "file": "s5.png",
+      "size_px": "1122x1402",
+      "attempts": 1
+    }
+  ],
+  "notes": "Built-in image generation tool used for all five slides. Each final image was visually checked item by item against expected.json. All expected text items matched character-for-character, including punctuation, ASCII vertical bars, wave dashes, racer names, the traditional 邊 in 渡邊哲也, and the full-width ※. No extra text, forbidden words, logos, watermarks, flags, bullet symbols, parentheses, or question marks were observed. Slides s1, s2, s3, and s5 matched all requirements on the first attempt. The first s4 output was 1072x1467, so it was regenerated; the second output was 1122x1402 and passed the visual text check."
+}
