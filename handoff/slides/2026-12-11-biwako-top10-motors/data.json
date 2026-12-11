@@ -1,0 +1,316 @@
+{
+ "venue": "びわこ",
+ "day": "2026-12-11",
+ "period": "2026-04-08〜2026-12-07",
+ "races": 1641,
+ "n_motors": 62,
+ "motor_2r_median": 32.72,
+ "new_series_check": {
+  "last_day": "2026-12-07",
+  "overlap_riders": 0,
+  "today_riders": 45,
+  "today_races": 12
+ },
+ "class_count_today": {
+  "A1": 8,
+  "A2": 12,
+  "B1": 22,
+  "B2": 3
+ },
+ "top10": [
+  {
+   "rank": 1,
+   "motor": 40,
+   "motor_2r_motors_json": 45.51,
+   "hidden": false,
+   "ex_adj": -0.0425,
+   "ex_top2": 0.605,
+   "starts": 167,
+   "names": [
+    "高田綾"
+   ],
+   "classes": [
+    "B1"
+   ],
+   "motor_2r_program": [
+    45.51
+   ],
+   "rides": [
+    {
+     "race": 1,
+     "boat": 4
+    },
+    {
+     "race": 6,
+     "boat": 2
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "motor": 11,
+   "motor_2r_motors_json": 44.81,
+   "hidden": false,
+   "ex_adj": -0.0199,
+   "ex_top2": 0.442,
+   "starts": 165,
+   "names": [],
+   "classes": [],
+   "motor_2r_program": [],
+   "rides": []
+  },
+  {
+   "rank": 3,
+   "motor": 25,
+   "motor_2r_motors_json": 27.45,
+   "hidden": true,
+   "ex_adj": -0.0187,
+   "ex_top2": 0.487,
+   "starts": 160,
+   "names": [],
+   "classes": [],
+   "motor_2r_program": [],
+   "rides": []
+  },
+  {
+   "rank": 4,
+   "motor": 57,
+   "motor_2r_motors_json": 43.83,
+   "hidden": false,
+   "ex_adj": -0.0186,
+   "ex_top2": 0.472,
+   "starts": 163,
+   "names": [
+    "佐藤大介"
+   ],
+   "classes": [
+    "A1"
+   ],
+   "motor_2r_program": [
+    43.83
+   ],
+   "rides": [
+    {
+     "race": 3,
+     "boat": 4
+    },
+    {
+     "race": 11,
+     "boat": 1
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "motor": 18,
+   "motor_2r_motors_json": 42.31,
+   "hidden": false,
+   "ex_adj": -0.0181,
+   "ex_top2": 0.456,
+   "starts": 169,
+   "names": [],
+   "classes": [],
+   "motor_2r_program": [],
+   "rides": []
+  },
+  {
+   "rank": 6,
+   "motor": 17,
+   "motor_2r_motors_json": 32.92,
+   "hidden": false,
+   "ex_adj": -0.0163,
+   "ex_top2": 0.432,
+   "starts": 162,
+   "names": [
+    "春園功太"
+   ],
+   "classes": [
+    "A1"
+   ],
+   "motor_2r_program": [
+    32.92
+   ],
+   "rides": [
+    {
+     "race": 4,
+     "boat": 3
+    },
+    {
+     "race": 10,
+     "boat": 6
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "motor": 58,
+   "motor_2r_motors_json": 31.82,
+   "hidden": true,
+   "ex_adj": -0.0152,
+   "ex_top2": 0.432,
+   "starts": 155,
+   "names": [
+    "田中宏樹"
+   ],
+   "classes": [
+    "A2"
+   ],
+   "motor_2r_program": [
+    31.82
+   ],
+   "rides": [
+    {
+     "race": 8,
+     "boat": 6
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "motor": 51,
+   "motor_2r_motors_json": 30.72,
+   "hidden": true,
+   "ex_adj": -0.0133,
+   "ex_top2": 0.366,
+   "starts": 153,
+   "names": [
+    "渡邊哲也"
+   ],
+   "classes": [
+    "B1"
+   ],
+   "motor_2r_program": [
+    30.72
+   ],
+   "rides": [
+    {
+     "race": 1,
+     "boat": 1
+    },
+    {
+     "race": 8,
+     "boat": 4
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "motor": 37,
+   "motor_2r_motors_json": 42.31,
+   "hidden": false,
+   "ex_adj": -0.0132,
+   "ex_top2": 0.54,
+   "starts": 163,
+   "names": [],
+   "classes": [],
+   "motor_2r_program": [],
+   "rides": []
+  },
+  {
+   "rank": 10,
+   "motor": 21,
+   "motor_2r_motors_json": 36.02,
+   "hidden": false,
+   "ex_adj": -0.0126,
+   "ex_top2": 0.379,
+   "starts": 161,
+   "names": [
+    "高山智至"
+   ],
+   "classes": [
+    "B1"
+   ],
+   "motor_2r_program": [
+    36.02
+   ],
+   "rides": [
+    {
+     "race": 5,
+     "boat": 5
+    }
+   ]
+  }
+ ],
+ "top10_today": [
+  {
+   "race": 1,
+   "boat": 1,
+   "name": "渡邊哲也",
+   "class": "B1",
+   "motor": 51,
+   "rank": 8
+  },
+  {
+   "race": 1,
+   "boat": 4,
+   "name": "高田綾",
+   "class": "B1",
+   "motor": 40,
+   "rank": 1
+  },
+  {
+   "race": 3,
+   "boat": 4,
+   "name": "佐藤大介",
+   "class": "A1",
+   "motor": 57,
+   "rank": 4
+  },
+  {
+   "race": 4,
+   "boat": 3,
+   "name": "春園功太",
+   "class": "A1",
+   "motor": 17,
+   "rank": 6
+  },
+  {
+   "race": 5,
+   "boat": 5,
+   "name": "高山智至",
+   "class": "B1",
+   "motor": 21,
+   "rank": 10
+  },
+  {
+   "race": 6,
+   "boat": 2,
+   "name": "高田綾",
+   "class": "B1",
+   "motor": 40,
+   "rank": 1
+  },
+  {
+   "race": 8,
+   "boat": 4,
+   "name": "渡邊哲也",
+   "class": "B1",
+   "motor": 51,
+   "rank": 8
+  },
+  {
+   "race": 8,
+   "boat": 6,
+   "name": "田中宏樹",
+   "class": "A2",
+   "motor": 58,
+   "rank": 7
+  },
+  {
+   "race": 10,
+   "boat": 6,
+   "name": "春園功太",
+   "class": "A1",
+   "motor": 17,
+   "rank": 6
+  },
+  {
+   "race": 11,
+   "boat": 1,
+   "name": "佐藤大介",
+   "class": "A1",
+   "motor": 57,
+   "rank": 4
+  }
+ ]
+}
