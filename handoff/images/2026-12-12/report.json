@@ -1,0 +1,30 @@
+{
+  "prompt": "Use case: photorealistic-natural\nAsset type: vertical editorial cover image for a Japanese boat-racing social post\nPrimary request: Create a photorealistic Japanese kyotei motorboat racing scene on Lake Biwa. Two or three boats travel in a close pack while exiting a turn.\nScene/backdrop: wide lake course with soft mountains on the distant horizon, overcast sky, gentle swell.\nSubject: Every boat must be a real Japanese kyotei-style single-seat racing boat, about 3 meters long, flat, low, and long relative to its racer, with a light white or pale-grey hull. Each has an OPEN cockpit with absolutely no canopy, roof, or windshield bubble. Each racer crouches or kneels very low inside, leaning forward, both hands on a small steering wheel, wearing a plain full-face helmet and plain racing suit; faces are not visible. Exactly one outboard motor at each stern, with a large white spray plume behind it.\nComposition/framing: vertical 4:5 cover composition, boats confined to the lower half; top 45 percent is dark, simple, and uncluttered negative space for later title overlay. Close pack exiting the turn, dynamic but anatomically and mechanically credible.\nLighting/mood: subdued overcast daylight, natural documentary sports photography, dramatic spray, realistic gentle waves.\nText: none.\nConstraints: no recognizable real person; all boats obey the same kyotei construction rules; no offshore powerboats, no F1 tunnel boats.\nAvoid: absolutely no text, letters, digits, numbers, logos, branding, watermarks, signage, number plates, banners, or flags anywhere in the image; no markings resembling characters; no canopy, roof, windshield bubble, enclosed cockpit, or multiple motors.",
+  "image_size": {
+    "width": 1122,
+    "height": 1402,
+    "unit": "px"
+  },
+  "verification": {
+    "method": "visual inspection",
+    "result": "pass",
+    "checks": {
+      "no_text_letters_or_numbers": true,
+      "no_logos_or_watermarks": true,
+      "no_flags_signage_or_number_plates": true,
+      "no_recognizable_real_person": true,
+      "two_or_three_boats_in_close_pack": true,
+      "authentic_low_long_kyotei_racing_boats": true,
+      "open_cockpits_without_canopy_roof_or_windshield": true,
+      "crouching_racers_with_hidden_faces": true,
+      "one_plain_stern_outboard_motor_per_boat": true,
+      "large_white_spray_plumes": true,
+      "wide_lake_and_soft_mountains": true,
+      "overcast_sky_and_gentle_swell": true,
+      "boats_in_lower_half": true,
+      "top_45_percent_dark_and_uncluttered": true
+    },
+    "notes": "The final image was visually inspected. It contains no text, letters, numbers, logos, watermarks, signage, number plates, or flags. It shows three low, long, light-colored Japanese kyotei-style boats in a close pack on a wide lake course beneath an overcast sky, with soft mountains on the horizon. Every cockpit is open, each anonymous racer crouches low with the face hidden, and each boat has one plain stern outboard motor with a large white spray plume. The boats remain in the lower half while the upper 45 percent is dark and uncluttered."
+  },
+  "sha256": "c736068a6083cb4d0dcfd1a5c90139e31cdf171b8018891c63eb9ac92ccb90ca"
+}
