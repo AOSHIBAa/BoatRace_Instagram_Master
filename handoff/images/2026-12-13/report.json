@@ -1,0 +1,31 @@
+{
+  "prompt": "Use case: photorealistic-natural\nAsset type: vertical Instagram cover image, 4:5\nPrimary request: A photorealistic Japanese kyotei motorboat race in late afternoon on an urban riverside course, warm low sunlight and light ripples.\nScene/backdrop: Subtle urban riverside structures in the far background, with no signage; warm late-afternoon atmosphere.\nSubject: Exactly one Japanese kyotei racing boat, about 3 meters long, flat, low, and elongated, with a light white or pale-grey hull. It is running straight at full speed, viewed from a dramatic low side angle. One outboard motor at the stern throws a large white spray plume behind it. The racer kneels/crouches very low in the open cockpit, leaning forward, both hands on a small steering wheel, wearing a completely plain full-face helmet and plain racing suit; face invisible.\nStyle/medium: highly realistic sports photography, natural detail, credible Japanese kyotei boat geometry.\nComposition/framing: portrait 4:5. Boat entirely in the lower half. Top 45 percent must be dark, simple, and uncluttered negative space for a title added later. Spray trails horizontally behind the boat.\nLighting/mood: warm low golden sunlight with strong yet natural backlighting; energetic race action.\nText: none.\nConstraints: OPEN cockpit only; no canopy, no roof, no windshield bubble. Single-seat boat, exactly one racer, exactly one outboard motor. Racer and equipment must be unbranded and unnumbered. No recognizable real person.\nAvoid: offshore powerboat, F1 tunnel boat, enclosed cockpit, canopy, roof, windshield, extra boats, extra people, text, letters, digits, numbers, logos, emblems, watermarks, signage, number plates, pennants, banners, flags anywhere in the image.",
+  "image_size": {
+    "width": 1122,
+    "height": 1402,
+    "unit": "px"
+  },
+  "verification": {
+    "method": "visual inspection",
+    "result": "pass",
+    "checks": {
+      "no_text_letters_or_numbers": true,
+      "no_logos_or_watermarks": true,
+      "no_flags_signage_or_number_plates": true,
+      "no_recognizable_real_person": true,
+      "exactly_one_boat": true,
+      "authentic_low_long_kyotei_racing_boat": true,
+      "open_cockpit_without_canopy_roof_or_windshield": true,
+      "crouching_racer_with_hidden_face": true,
+      "plain_helmet_and_racing_suit": true,
+      "exactly_one_plain_stern_outboard_motor": true,
+      "large_white_spray_plume": true,
+      "late_afternoon_warm_low_sunlight": true,
+      "urban_riverside_course_with_light_ripples": true,
+      "boat_in_lower_half": true,
+      "top_45_percent_dark_and_uncluttered": true
+    },
+    "notes": "The final image was visually inspected. It contains no text, letters, numbers, logos, watermarks, signage, number plates, or flags. It shows one low, long, light-colored Japanese kyotei racing boat running straight at full speed on an urban riverside course in warm late-afternoon light. The cockpit is open, the anonymous racer crouches low with the face hidden, and the boat has one plain stern outboard motor with a large white spray plume. The boat remains in the lower half while the upper 45 percent is dark and uncluttered."
+  },
+  "sha256": "e239d2f9aae43e43fbf651135f952e0364536f86ab9d6a39791cc6027beb48ba"
+}
