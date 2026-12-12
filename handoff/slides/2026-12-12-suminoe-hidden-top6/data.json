@@ -1,0 +1,217 @@
+{
+ "venue": "住之江",
+ "period": [
+  "2026-04-03",
+  "2026-12-05"
+ ],
+ "races": 1560,
+ "n_motors": 65,
+ "motor_2r_median_65_mixed": 33.78,
+ "median47": 31.41,
+ "n_used_today": 47,
+ "absent_ranks_top15": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  10,
+  12
+ ],
+ "unknown_class_rows": 0,
+ "a1_all": {
+  "a1": 2785,
+  "n": 9343,
+  "pct": 29.8
+ },
+ "top6": [
+  {
+   "rank": 8,
+   "motor": 30,
+   "motor_2r": 25.17,
+   "r2_rank47": 38,
+   "r2_ties": 2,
+   "hidden": true,
+   "t": -4.14,
+   "starts": 136,
+   "a1": {
+    "a1": 19,
+    "n": 136,
+    "pct": 14.0
+   }
+  },
+  {
+   "rank": 9,
+   "motor": 13,
+   "motor_2r": 27.46,
+   "r2_rank47": 36,
+   "r2_ties": 1,
+   "hidden": true,
+   "t": -3.54,
+   "starts": 135,
+   "a1": {
+    "a1": 18,
+    "n": 135,
+    "pct": 13.3
+   }
+  },
+  {
+   "rank": 11,
+   "motor": 12,
+   "motor_2r": 33.33,
+   "r2_rank47": 17,
+   "r2_ties": 1,
+   "hidden": true,
+   "t": -3.0,
+   "starts": 142,
+   "a1": {
+    "a1": 38,
+    "n": 142,
+    "pct": 26.8
+   }
+  },
+  {
+   "rank": 13,
+   "motor": 52,
+   "motor_2r": 33.12,
+   "r2_rank47": 18,
+   "r2_ties": 1,
+   "hidden": true,
+   "t": -2.91,
+   "starts": 146,
+   "a1": {
+    "a1": 57,
+    "n": 146,
+    "pct": 39.0
+   }
+  },
+  {
+   "rank": 14,
+   "motor": 61,
+   "motor_2r": 33.77,
+   "r2_rank47": 16,
+   "r2_ties": 1,
+   "hidden": true,
+   "t": -2.86,
+   "starts": 148,
+   "a1": {
+    "a1": 25,
+    "n": 148,
+    "pct": 16.9
+   }
+  },
+  {
+   "rank": 15,
+   "motor": 36,
+   "motor_2r": 21.99,
+   "r2_rank47": 44,
+   "r2_ties": 1,
+   "hidden": true,
+   "t": -2.85,
+   "starts": 134,
+   "a1": {
+    "a1": 21,
+    "n": 134,
+    "pct": 15.7
+   }
+  }
+ ],
+ "today": [
+  {
+   "race": 1,
+   "boat": 5,
+   "name": "森竜也",
+   "class": "B1",
+   "motor": 12,
+   "rank": 11
+  },
+  {
+   "race": 2,
+   "boat": 4,
+   "name": "関根彰人",
+   "class": "B1",
+   "motor": 13,
+   "rank": 9
+  },
+  {
+   "race": 2,
+   "boat": 5,
+   "name": "古澤光紀",
+   "class": "A2",
+   "motor": 36,
+   "rank": 15
+  },
+  {
+   "race": 4,
+   "boat": 1,
+   "name": "竹腰正樹",
+   "class": "B1",
+   "motor": 30,
+   "rank": 8
+  },
+  {
+   "race": 5,
+   "boat": 3,
+   "name": "森竜也",
+   "class": "B1",
+   "motor": 12,
+   "rank": 11
+  },
+  {
+   "race": 5,
+   "boat": 6,
+   "name": "天野友和",
+   "class": "A2",
+   "motor": 61,
+   "rank": 14
+  },
+  {
+   "race": 9,
+   "boat": 5,
+   "name": "竹腰正樹",
+   "class": "B1",
+   "motor": 30,
+   "rank": 8
+  },
+  {
+   "race": 9,
+   "boat": 6,
+   "name": "関根彰人",
+   "class": "B1",
+   "motor": 13,
+   "rank": 9
+  },
+  {
+   "race": 10,
+   "boat": 5,
+   "name": "登玉隼百",
+   "class": "A2",
+   "motor": 52,
+   "rank": 13
+  },
+  {
+   "race": 11,
+   "boat": 3,
+   "name": "古澤光紀",
+   "class": "A2",
+   "motor": 36,
+   "rank": 15
+  },
+  {
+   "race": 11,
+   "boat": 4,
+   "name": "天野友和",
+   "class": "A2",
+   "motor": 61,
+   "rank": 14
+  }
+ ],
+ "today_classes": {
+  "A2": 12,
+  "B1": 23,
+  "B2": 4,
+  "A1": 8
+ }
+}
