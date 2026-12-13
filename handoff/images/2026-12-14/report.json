@@ -1,0 +1,26 @@
+{
+  "prompt": "Use case: photorealistic-natural\nAsset type: vertical social-media cover image, 4:5 composition\nPrimary request: A photorealistic Japanese kyotei motorboat racing scene on a wide lake course, banking into a tight left turn around one orange-and-white cylindrical turn buoy, with white spray curving outward.\nScene/backdrop: wide Japanese lake with soft hazy mountains low on the horizon, overcast sky, gentle swell.\nSubject: exactly one authentic Japanese kyotei racing boat, about 3 m long, flat, low, and long relative to the racer; light white or pale-grey hull; open single-seat cockpit; no canopy, roof, or windshield bubble; exactly one outboard motor at the stern with a large white spray plume. The racer kneels/crouches very low, leans forward, and holds a small steering wheel with both hands; plain full-face helmet and plain racing suit; face fully hidden.\nStyle/medium: highly realistic editorial sports photography with natural water texture and believable boat geometry.\nComposition/framing: portrait 4:5; boat and buoy entirely in the lower half; top 45% dark, calm, uncluttered negative space consisting only of overcast sky and subtle distant mountains, reserved for later title overlay.\nLighting/mood: dramatic but natural cool overcast light.\nConstraints: no recognizable person; racer anonymous; authentic kyotei boat rather than offshore powerboat or F1 tunnel boat.\nAvoid: absolutely no text, letters, numbers, logos, branding, watermarks, signage, number plates, banners, or flags anywhere; no symbols resembling writing; no extra boats; no enclosed cockpit; no canopy; no roof; no windshield bubble.",
+  "edit_prompt": "Edit the previously generated image with one precise change only: remove every faint marking, scratch, glyph-like shape, or text-like artifact from the orange top band of the turn buoy, making the buoy surface uniformly plain orange and white with natural wear but absolutely no symbols or writing. Also inspect the rest of the scene and remove any accidental text-like markings. Preserve the exact boat, anonymous racer, open cockpit, outboard motor, water spray, mountains, overcast lighting, portrait composition, and dark empty upper 45% unchanged. Absolutely no text, letters, numbers, logos, watermarks, signage, number plates, or flags anywhere.",
+  "image_size": {
+    "width": 1122,
+    "height": 1402,
+    "unit": "px"
+  },
+  "verification": {
+    "method": "visual inspection",
+    "passed": true,
+    "checks": {
+      "no_text_letters_or_numbers": true,
+      "no_logos_or_watermarks": true,
+      "no_signage_or_number_plates": true,
+      "no_flags": true,
+      "no_recognizable_person": true,
+      "kyotei_open_cockpit_boat": true,
+      "single_outboard_motor": true,
+      "orange_white_turn_buoy": true,
+      "dark_uncluttered_upper_space": true
+    },
+    "notes": "目視で、文字・数字・ロゴ・透かし・看板・艇番プレート・旗がないこと、人物を特定できないこと、オープンコックピットの競艇型ボート、単一の船外機、旋回ブイ、湖と山並み、暗く整理された上部余白を確認した。"
+  },
+  "sha256": "e18c24bdd19525a8eec2b16126986484b6a67e6cbabb2965691ef5f57d458b5c"
+}
