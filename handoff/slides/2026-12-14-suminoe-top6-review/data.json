@@ -1,0 +1,432 @@
+{
+ "six_runs": [
+  {
+   "date": "2026-12-12",
+   "race": 1,
+   "boat": 5,
+   "entrance": "5",
+   "name": "森竜也",
+   "motor": 12,
+   "ex_rank": 1,
+   "pos": 4,
+   "pos_raw": "4",
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-12",
+   "race": 2,
+   "boat": 4,
+   "entrance": "4",
+   "name": "関根彰人",
+   "motor": 13,
+   "ex_rank": 3,
+   "pos": 3,
+   "pos_raw": "3",
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-12",
+   "race": 2,
+   "boat": 5,
+   "entrance": "5",
+   "name": "古澤光紀",
+   "motor": 36,
+   "ex_rank": 4,
+   "pos": 2,
+   "pos_raw": "2",
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-12",
+   "race": 4,
+   "boat": 1,
+   "entrance": "1",
+   "name": "竹腰正樹",
+   "motor": 30,
+   "ex_rank": 1,
+   "pos": 1,
+   "pos_raw": "1",
+   "sanrentan": [
+    "840"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "race": 5,
+   "boat": 3,
+   "entrance": "3",
+   "name": "森竜也",
+   "motor": 12,
+   "ex_rank": 2,
+   "pos": 5,
+   "pos_raw": "5",
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-12",
+   "race": 5,
+   "boat": 6,
+   "entrance": "6",
+   "name": "天野友和",
+   "motor": 61,
+   "ex_rank": 3,
+   "pos": 4,
+   "pos_raw": "4",
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-12",
+   "race": 9,
+   "boat": 5,
+   "entrance": "5",
+   "name": "竹腰正樹",
+   "motor": 30,
+   "ex_rank": 4,
+   "pos": 5,
+   "pos_raw": "5",
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-12",
+   "race": 9,
+   "boat": 6,
+   "entrance": "6",
+   "name": "関根彰人",
+   "motor": 13,
+   "ex_rank": 4,
+   "pos": 1,
+   "pos_raw": "1",
+   "sanrentan": [
+    "92740"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "race": 10,
+   "boat": 5,
+   "entrance": "5",
+   "name": "登玉隼百",
+   "motor": 52,
+   "ex_rank": 1,
+   "pos": 6,
+   "pos_raw": "6",
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-12",
+   "race": 11,
+   "boat": 3,
+   "entrance": "3",
+   "name": "古澤光紀",
+   "motor": 36,
+   "ex_rank": 1,
+   "pos": 4,
+   "pos_raw": "4",
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-12",
+   "race": 11,
+   "boat": 4,
+   "entrance": "4",
+   "name": "天野友和",
+   "motor": 61,
+   "ex_rank": 5,
+   "pos": 2,
+   "pos_raw": "2",
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-13",
+   "race": 4,
+   "boat": 6,
+   "entrance": "6",
+   "name": "竹腰正樹",
+   "motor": 30,
+   "ex_rank": 1,
+   "pos": 6,
+   "pos_raw": "6",
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-13",
+   "race": 5,
+   "boat": 3,
+   "entrance": "3",
+   "name": "関根彰人",
+   "motor": 13,
+   "ex_rank": 4,
+   "pos": 2,
+   "pos_raw": "2",
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-13",
+   "race": 5,
+   "boat": 6,
+   "entrance": "5",
+   "name": "登玉隼百",
+   "motor": 52,
+   "ex_rank": 1,
+   "pos": 4,
+   "pos_raw": "4",
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-13",
+   "race": 7,
+   "boat": 1,
+   "entrance": "1",
+   "name": "森竜也",
+   "motor": 12,
+   "ex_rank": 1,
+   "pos": 1,
+   "pos_raw": "1",
+   "sanrentan": [
+    "1310"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "race": 9,
+   "boat": 1,
+   "entrance": "1",
+   "name": "天野友和",
+   "motor": 61,
+   "ex_rank": 1,
+   "pos": 1,
+   "pos_raw": "1",
+   "sanrentan": [
+    "520"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "race": 10,
+   "boat": 1,
+   "entrance": "1",
+   "name": "古澤光紀",
+   "motor": 36,
+   "ex_rank": 3,
+   "pos": 1,
+   "pos_raw": "1",
+   "sanrentan": [
+    "21930"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "race": 11,
+   "boat": 2,
+   "entrance": "2",
+   "name": "登玉隼百",
+   "motor": 52,
+   "ex_rank": 1,
+   "pos": 1,
+   "pos_raw": "1",
+   "sanrentan": [
+    "6690"
+   ]
+  }
+ ],
+ "six": {
+  "n": 18,
+  "ex12": 10,
+  "r2": 9,
+  "win": 6,
+  "nopos": 0,
+  "noex": 0
+ },
+ "others": {
+  "n": 126,
+  "ex12": 42,
+  "r2": 39,
+  "win": 18,
+  "nopos": 2,
+  "noex": 0
+ },
+ "per_motor": {
+  "30": {
+   "n": 3,
+   "ex12": 2,
+   "r2": 1,
+   "win": 1,
+   "nopos": 0,
+   "noex": 0
+  },
+  "13": {
+   "n": 3,
+   "ex12": 0,
+   "r2": 2,
+   "win": 1,
+   "nopos": 0,
+   "noex": 0
+  },
+  "12": {
+   "n": 3,
+   "ex12": 3,
+   "r2": 1,
+   "win": 1,
+   "nopos": 0,
+   "noex": 0
+  },
+  "52": {
+   "n": 3,
+   "ex12": 3,
+   "r2": 1,
+   "win": 1,
+   "nopos": 0,
+   "noex": 0
+  },
+  "61": {
+   "n": 3,
+   "ex12": 1,
+   "r2": 2,
+   "win": 1,
+   "nopos": 0,
+   "noex": 0
+  },
+  "36": {
+   "n": 3,
+   "ex12": 1,
+   "r2": 2,
+   "win": 1,
+   "nopos": 0,
+   "noex": 0
+  }
+ },
+ "races_per_day": {
+  "2026-12-12": 12,
+  "2026-12-13": 12
+ },
+ "a1_six_runs": null,
+ "new_rank": {
+  "30": 7,
+  "13": 9,
+  "12": 10,
+  "52": 12,
+  "61": 13,
+  "36": 14
+ },
+ "period_now": [
+  "2026-04-03",
+  "2026-12-13"
+ ],
+ "n_motors": 65,
+ "today": [
+  {
+   "race": 1,
+   "boat": 2,
+   "name": "竹腰正樹",
+   "class": "B1",
+   "motor": 30,
+   "old_rank": 8,
+   "new_rank": 7
+  },
+  {
+   "race": 2,
+   "boat": 4,
+   "name": "森竜也",
+   "class": "B1",
+   "motor": 12,
+   "old_rank": 11,
+   "new_rank": 10
+  },
+  {
+   "race": 2,
+   "boat": 5,
+   "name": "天野友和",
+   "class": "A2",
+   "motor": 61,
+   "old_rank": 14,
+   "new_rank": 13
+  },
+  {
+   "race": 2,
+   "boat": 6,
+   "name": "古澤光紀",
+   "class": "A2",
+   "motor": 36,
+   "old_rank": 15,
+   "new_rank": 14
+  },
+  {
+   "race": 3,
+   "boat": 1,
+   "name": "関根彰人",
+   "class": "B1",
+   "motor": 13,
+   "old_rank": 9,
+   "new_rank": 9
+  },
+  {
+   "race": 5,
+   "boat": 4,
+   "name": "竹腰正樹",
+   "class": "B1",
+   "motor": 30,
+   "old_rank": 8,
+   "new_rank": 7
+  },
+  {
+   "race": 7,
+   "boat": 6,
+   "name": "森竜也",
+   "class": "B1",
+   "motor": 12,
+   "old_rank": 11,
+   "new_rank": 10
+  },
+  {
+   "race": 8,
+   "boat": 1,
+   "name": "登玉隼百",
+   "class": "A2",
+   "motor": 52,
+   "old_rank": 13,
+   "new_rank": 12
+  },
+  {
+   "race": 11,
+   "boat": 4,
+   "name": "古澤光紀",
+   "class": "A2",
+   "motor": 36,
+   "old_rank": 15,
+   "new_rank": 14
+  },
+  {
+   "race": 11,
+   "boat": 5,
+   "name": "関根彰人",
+   "class": "B1",
+   "motor": 13,
+   "old_rank": 9,
+   "new_rank": 9
+  },
+  {
+   "race": 12,
+   "boat": 3,
+   "name": "天野友和",
+   "class": "A2",
+   "motor": 61,
+   "old_rank": 14,
+   "new_rank": 13
+  },
+  {
+   "race": 12,
+   "boat": 4,
+   "name": "登玉隼百",
+   "class": "A2",
+   "motor": 52,
+   "old_rank": 13,
+   "new_rank": 12
+  }
+ ],
+ "a1_six": 0,
+ "lane1_six": 4,
+ "lane1_entr_six": 4,
+ "a1_others": 27,
+ "lane1_others": 20,
+ "lane1_entr_others": 20
+}
