@@ -1,0 +1,10 @@
+{
+  "slides": [
+    {"file": "s1.png", "size_px": "1122x1402", "attempts": 3},
+    {"file": "s2.png", "size_px": "1122x1402", "attempts": 1},
+    {"file": "s3.png", "size_px": "1122x1402", "attempts": 1},
+    {"file": "s4.png", "size_px": "1122x1402", "attempts": 1},
+    {"file": "s5.png", "size_px": "1122x1402", "attempts": 1}
+  ],
+  "notes": "組み込み画像生成ツールを使用。各画像をexpected.jsonと目視で項目ごとに照合し、採用したs1〜s5は全テキストが一致し、余分な文字がないことを確認した。s1は初回が1072x1467だったため再生成し、2回目の1122x1402を採用した。並行して実行済みだった3回目も1072x1467だった。s2〜s5は初回を採用した。"
+}
