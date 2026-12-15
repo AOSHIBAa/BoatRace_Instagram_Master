@@ -1,0 +1,663 @@
+{
+ "period": [
+  "2026-04-08",
+  "2026-12-07"
+ ],
+ "n_motors": 62,
+ "median_2r_motorsjson": 32.72,
+ "races": {
+  "2026-12-11": 12,
+  "2026-12-12": 12,
+  "2026-12-13": 12,
+  "2026-12-14": 12
+ },
+ "old_rank": {
+  "40": 1,
+  "57": 4,
+  "17": 6,
+  "58": 7,
+  "51": 8,
+  "21": 10
+ },
+ "six": {
+  "n": 39,
+  "ex12": 19,
+  "r2": 19,
+  "win": 11,
+  "nopos": 0,
+  "noex": 0,
+  "a1": 14,
+  "lane1": 6
+ },
+ "others": {
+  "n": 248,
+  "ex12": 81,
+  "r2": 77,
+  "win": 37,
+  "nopos": 1,
+  "noex": 0,
+  "a1": 42,
+  "lane1": 42
+ },
+ "two": {
+  "n": 14,
+  "ex12": 14,
+  "r2": 10,
+  "win": 7,
+  "nopos": 0,
+  "noex": 0,
+  "a1": 7,
+  "lane1": 2
+ },
+ "per_motor": {
+  "40": {
+   "n": 6,
+   "ex12": 2,
+   "r2": 3,
+   "win": 1,
+   "nopos": 0,
+   "noex": 0,
+   "a1": 0,
+   "lane1": 1
+  },
+  "57": {
+   "n": 7,
+   "ex12": 0,
+   "r2": 5,
+   "win": 2,
+   "nopos": 0,
+   "noex": 0,
+   "a1": 7,
+   "lane1": 1
+  },
+  "17": {
+   "n": 7,
+   "ex12": 7,
+   "r2": 6,
+   "win": 3,
+   "nopos": 0,
+   "noex": 0,
+   "a1": 7,
+   "lane1": 1
+  },
+  "58": {
+   "n": 7,
+   "ex12": 7,
+   "r2": 4,
+   "win": 4,
+   "nopos": 0,
+   "noex": 0,
+   "a1": 0,
+   "lane1": 1
+  },
+  "51": {
+   "n": 6,
+   "ex12": 2,
+   "r2": 0,
+   "win": 0,
+   "nopos": 0,
+   "noex": 0,
+   "a1": 0,
+   "lane1": 1
+  },
+  "21": {
+   "n": 6,
+   "ex12": 1,
+   "r2": 1,
+   "win": 1,
+   "nopos": 0,
+   "noex": 0,
+   "a1": 0,
+   "lane1": 1
+  }
+ },
+ "all_ex12_100pct": [
+  17,
+  58
+ ],
+ "two_runs": [
+  {
+   "date": "2026-12-11",
+   "race": 4,
+   "boat": 3,
+   "entrance": "4",
+   "name": "春園功太",
+   "class": "A1",
+   "motor": 17,
+   "ex": 6.69,
+   "ex_rank": 1,
+   "ex_tie": false,
+   "pos": 2,
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-11",
+   "race": 10,
+   "boat": 6,
+   "entrance": "6",
+   "name": "春園功太",
+   "class": "A1",
+   "motor": 17,
+   "ex": 6.65,
+   "ex_rank": 1,
+   "ex_tie": false,
+   "pos": 2,
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-12",
+   "race": 9,
+   "boat": 2,
+   "entrance": "2",
+   "name": "春園功太",
+   "class": "A1",
+   "motor": 17,
+   "ex": 6.61,
+   "ex_rank": 2,
+   "ex_tie": false,
+   "pos": 1,
+   "sanrentan": 980
+  },
+  {
+   "date": "2026-12-13",
+   "race": 6,
+   "boat": 1,
+   "entrance": "1",
+   "name": "春園功太",
+   "class": "A1",
+   "motor": 17,
+   "ex": 6.6,
+   "ex_rank": 1,
+   "ex_tie": false,
+   "pos": 1,
+   "sanrentan": 600
+  },
+  {
+   "date": "2026-12-13",
+   "race": 11,
+   "boat": 5,
+   "entrance": "5",
+   "name": "春園功太",
+   "class": "A1",
+   "motor": 17,
+   "ex": 6.62,
+   "ex_rank": 1,
+   "ex_tie": false,
+   "pos": 5,
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-14",
+   "race": 6,
+   "boat": 4,
+   "entrance": "4",
+   "name": "春園功太",
+   "class": "A1",
+   "motor": 17,
+   "ex": 6.68,
+   "ex_rank": 2,
+   "ex_tie": false,
+   "pos": 2,
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-14",
+   "race": 10,
+   "boat": 2,
+   "entrance": "2",
+   "name": "春園功太",
+   "class": "A1",
+   "motor": 17,
+   "ex": 6.62,
+   "ex_rank": 1,
+   "ex_tie": false,
+   "pos": 1,
+   "sanrentan": 580
+  },
+  {
+   "date": "2026-12-11",
+   "race": 8,
+   "boat": 6,
+   "entrance": "6",
+   "name": "田中宏樹",
+   "class": "A2",
+   "motor": 58,
+   "ex": 6.69,
+   "ex_rank": 1,
+   "ex_tie": false,
+   "pos": 1,
+   "sanrentan": 3980
+  },
+  {
+   "date": "2026-12-12",
+   "race": 3,
+   "boat": 5,
+   "entrance": "5",
+   "name": "田中宏樹",
+   "class": "A2",
+   "motor": 58,
+   "ex": 6.5,
+   "ex_rank": 1,
+   "ex_tie": false,
+   "pos": 1,
+   "sanrentan": 4600
+  },
+  {
+   "date": "2026-12-12",
+   "race": 8,
+   "boat": 3,
+   "entrance": "3",
+   "name": "田中宏樹",
+   "class": "A2",
+   "motor": 58,
+   "ex": 6.55,
+   "ex_rank": 1,
+   "ex_tie": false,
+   "pos": 1,
+   "sanrentan": 1040
+  },
+  {
+   "date": "2026-12-13",
+   "race": 3,
+   "boat": 2,
+   "entrance": "3",
+   "name": "田中宏樹",
+   "class": "A2",
+   "motor": 58,
+   "ex": 6.54,
+   "ex_rank": 1,
+   "ex_tie": false,
+   "pos": 5,
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-13",
+   "race": 9,
+   "boat": 4,
+   "entrance": "4",
+   "name": "田中宏樹",
+   "class": "A2",
+   "motor": 58,
+   "ex": 6.63,
+   "ex_rank": 1,
+   "ex_tie": true,
+   "pos": 3,
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-14",
+   "race": 3,
+   "boat": 1,
+   "entrance": "1",
+   "name": "田中宏樹",
+   "class": "A2",
+   "motor": 58,
+   "ex": 6.61,
+   "ex_rank": 1,
+   "ex_tie": false,
+   "pos": 1,
+   "sanrentan": 8210
+  },
+  {
+   "date": "2026-12-14",
+   "race": 12,
+   "boat": 5,
+   "entrance": "5",
+   "name": "田中宏樹",
+   "class": "A2",
+   "motor": 58,
+   "ex": 6.57,
+   "ex_rank": 1,
+   "ex_tie": false,
+   "pos": 5,
+   "sanrentan": null
+  }
+ ],
+ "r10": [
+  {
+   "race": 10,
+   "boat": 1,
+   "name": "春園功太",
+   "class": "A1",
+   "motor": 17,
+   "rank": 6,
+   "motor_2r": "32.92",
+   "series": {
+    "n": 7,
+    "ex12": 7,
+    "r2": 6,
+    "win": 3,
+    "nopos": 0,
+    "noex": 0,
+    "a1": 7,
+    "lane1": 1
+   }
+  },
+  {
+   "race": 10,
+   "boat": 2,
+   "name": "坂元浩仁",
+   "class": "A1",
+   "motor": 36,
+   "rank": 19,
+   "motor_2r": "29.27",
+   "series": {
+    "n": 7,
+    "ex12": 0,
+    "r2": 6,
+    "win": 2,
+    "nopos": 0,
+    "noex": 0,
+    "a1": 7,
+    "lane1": 2
+   }
+  },
+  {
+   "race": 10,
+   "boat": 3,
+   "name": "田中宏樹",
+   "class": "A2",
+   "motor": 58,
+   "rank": 7,
+   "motor_2r": "31.82",
+   "series": {
+    "n": 7,
+    "ex12": 7,
+    "r2": 4,
+    "win": 4,
+    "nopos": 0,
+    "noex": 0,
+    "a1": 0,
+    "lane1": 1
+   }
+  },
+  {
+   "race": 10,
+   "boat": 4,
+   "name": "入海馨",
+   "class": "A2",
+   "motor": 31,
+   "rank": 28,
+   "motor_2r": "34.57",
+   "series": {
+    "n": 7,
+    "ex12": 2,
+    "r2": 3,
+    "win": 1,
+    "nopos": 0,
+    "noex": 0,
+    "a1": 0,
+    "lane1": 1
+   }
+  },
+  {
+   "race": 10,
+   "boat": 5,
+   "name": "橋本年光",
+   "class": "B1",
+   "motor": 45,
+   "rank": 38,
+   "motor_2r": "36.18",
+   "series": {
+    "n": 6,
+    "ex12": 2,
+    "r2": 2,
+    "win": 1,
+    "nopos": 0,
+    "noex": 0,
+    "a1": 0,
+    "lane1": 1
+   }
+  },
+  {
+   "race": 10,
+   "boat": 6,
+   "name": "平田健之佑",
+   "class": "A2",
+   "motor": 27,
+   "rank": 54,
+   "motor_2r": "29.22",
+   "series": {
+    "n": 7,
+    "ex12": 1,
+    "r2": 3,
+    "win": 1,
+    "nopos": 0,
+    "noex": 0,
+    "a1": 0,
+    "lane1": 1
+   }
+  }
+ ],
+ "six_today": [
+  {
+   "race": 1,
+   "boat": 5,
+   "name": "高田綾",
+   "class": "B1",
+   "motor": 40,
+   "rank": 1,
+   "motor_2r": "45.51",
+   "series": {
+    "n": 6,
+    "ex12": 2,
+    "r2": 3,
+    "win": 1,
+    "nopos": 0,
+    "noex": 0,
+    "a1": 0,
+    "lane1": 1
+   }
+  },
+  {
+   "race": 1,
+   "boat": 6,
+   "name": "高山智至",
+   "class": "B1",
+   "motor": 21,
+   "rank": 10,
+   "motor_2r": "36.02",
+   "series": {
+    "n": 6,
+    "ex12": 1,
+    "r2": 1,
+    "win": 1,
+    "nopos": 0,
+    "noex": 0,
+    "a1": 0,
+    "lane1": 1
+   }
+  },
+  {
+   "race": 4,
+   "boat": 4,
+   "name": "佐藤大介",
+   "class": "A1",
+   "motor": 57,
+   "rank": 4,
+   "motor_2r": "43.83",
+   "series": {
+    "n": 7,
+    "ex12": 0,
+    "r2": 5,
+    "win": 2,
+    "nopos": 0,
+    "noex": 0,
+    "a1": 7,
+    "lane1": 1
+   }
+  },
+  {
+   "race": 4,
+   "boat": 6,
+   "name": "田中宏樹",
+   "class": "A2",
+   "motor": 58,
+   "rank": 7,
+   "motor_2r": "31.82",
+   "series": {
+    "n": 7,
+    "ex12": 7,
+    "r2": 4,
+    "win": 4,
+    "nopos": 0,
+    "noex": 0,
+    "a1": 0,
+    "lane1": 1
+   }
+  },
+  {
+   "race": 5,
+   "boat": 6,
+   "name": "春園功太",
+   "class": "A1",
+   "motor": 17,
+   "rank": 6,
+   "motor_2r": "32.92",
+   "series": {
+    "n": 7,
+    "ex12": 7,
+    "r2": 6,
+    "win": 3,
+    "nopos": 0,
+    "noex": 0,
+    "a1": 7,
+    "lane1": 1
+   }
+  },
+  {
+   "race": 7,
+   "boat": 3,
+   "name": "高山智至",
+   "class": "B1",
+   "motor": 21,
+   "rank": 10,
+   "motor_2r": "36.02",
+   "series": {
+    "n": 6,
+    "ex12": 1,
+    "r2": 1,
+    "win": 1,
+    "nopos": 0,
+    "noex": 0,
+    "a1": 0,
+    "lane1": 1
+   }
+  },
+  {
+   "race": 8,
+   "boat": 2,
+   "name": "渡邊哲也",
+   "class": "B1",
+   "motor": 51,
+   "rank": 8,
+   "motor_2r": "30.72",
+   "series": {
+    "n": 6,
+    "ex12": 2,
+    "r2": 0,
+    "win": 0,
+    "nopos": 0,
+    "noex": 0,
+    "a1": 0,
+    "lane1": 1
+   }
+  },
+  {
+   "race": 9,
+   "boat": 2,
+   "name": "高田綾",
+   "class": "B1",
+   "motor": 40,
+   "rank": 1,
+   "motor_2r": "45.51",
+   "series": {
+    "n": 6,
+    "ex12": 2,
+    "r2": 3,
+    "win": 1,
+    "nopos": 0,
+    "noex": 0,
+    "a1": 0,
+    "lane1": 1
+   }
+  },
+  {
+   "race": 10,
+   "boat": 1,
+   "name": "春園功太",
+   "class": "A1",
+   "motor": 17,
+   "rank": 6,
+   "motor_2r": "32.92",
+   "series": {
+    "n": 7,
+    "ex12": 7,
+    "r2": 6,
+    "win": 3,
+    "nopos": 0,
+    "noex": 0,
+    "a1": 7,
+    "lane1": 1
+   }
+  },
+  {
+   "race": 10,
+   "boat": 3,
+   "name": "田中宏樹",
+   "class": "A2",
+   "motor": 58,
+   "rank": 7,
+   "motor_2r": "31.82",
+   "series": {
+    "n": 7,
+    "ex12": 7,
+    "r2": 4,
+    "win": 4,
+    "nopos": 0,
+    "noex": 0,
+    "a1": 0,
+    "lane1": 1
+   }
+  },
+  {
+   "race": 12,
+   "boat": 3,
+   "name": "佐藤大介",
+   "class": "A1",
+   "motor": 57,
+   "rank": 4,
+   "motor_2r": "43.83",
+   "series": {
+    "n": 7,
+    "ex12": 0,
+    "r2": 5,
+    "win": 2,
+    "nopos": 0,
+    "noex": 0,
+    "a1": 7,
+    "lane1": 1
+   }
+  }
+ ],
+ "other_riders_check": {
+  "40": [
+   "高田綾"
+  ],
+  "57": [
+   "佐藤大介"
+  ],
+  "17": [
+   "春園功太"
+  ],
+  "58": [
+   "田中宏樹"
+  ],
+  "51": [
+   "渡邊哲也"
+  ],
+  "21": [
+   "高山智至"
+  ]
+ }
+}
