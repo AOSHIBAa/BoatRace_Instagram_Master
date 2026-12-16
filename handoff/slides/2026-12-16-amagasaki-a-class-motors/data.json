@@ -1,0 +1,473 @@
+{
+ "start": "2026-04-17",
+ "end": "2026-12-13",
+ "races": 1866,
+ "races_json": 1864,
+ "n_motors": 63,
+ "median_2r": 33.33,
+ "no_class": 0,
+ "table": [
+  {
+   "rank": 1,
+   "motor": 56,
+   "prev_name": "守屋美穂",
+   "prev_class": "A1",
+   "prev": {
+    "n": 10,
+    "ex12": 6,
+    "r2": 6,
+    "win": 4,
+    "ex12_pct": 60.0,
+    "r2_pct": 60.0,
+    "win_pct": 40.0,
+    "lane1_pct": 30.0,
+    "nopos": 0
+   },
+   "now_name": "土屋南",
+   "now_class": "A2",
+   "motor_2r": "46.49"
+  },
+  {
+   "rank": 2,
+   "motor": 23,
+   "prev_name": "古園井綾南",
+   "prev_class": "B2",
+   "prev": {
+    "n": 9,
+    "ex12": 7,
+    "r2": 1,
+    "win": 0,
+    "ex12_pct": 77.8,
+    "r2_pct": 11.1,
+    "win_pct": 0.0,
+    "lane1_pct": 0.0,
+    "nopos": 1
+   },
+   "now_name": "伊藤将吉",
+   "now_class": "A2",
+   "motor_2r": "44.81"
+  },
+  {
+   "rank": 3,
+   "motor": 63,
+   "prev_name": "高橋涼夏",
+   "prev_class": "B2",
+   "prev": {
+    "n": 9,
+    "ex12": 2,
+    "r2": 1,
+    "win": 1,
+    "ex12_pct": 22.2,
+    "r2_pct": 11.1,
+    "win_pct": 11.1,
+    "lane1_pct": 11.1,
+    "nopos": 0
+   },
+   "now_name": "渡邉優美",
+   "now_class": "A1",
+   "motor_2r": "37.43"
+  },
+  {
+   "rank": 4,
+   "motor": 54,
+   "prev_name": "島田なぎさ",
+   "prev_class": "B2",
+   "prev": {
+    "n": 10,
+    "ex12": 2,
+    "r2": 3,
+    "win": 1,
+    "ex12_pct": 20.0,
+    "r2_pct": 30.0,
+    "win_pct": 10.0,
+    "lane1_pct": 10.0,
+    "nopos": 0
+   },
+   "now_name": "山下大輝",
+   "now_class": "A1",
+   "motor_2r": "41.49"
+  },
+  {
+   "rank": 5,
+   "motor": 61,
+   "prev_name": "宮城那菜",
+   "prev_class": "B2",
+   "prev": {
+    "n": 8,
+    "ex12": 6,
+    "r2": 0,
+    "win": 0,
+    "ex12_pct": 75.0,
+    "r2_pct": 0.0,
+    "win_pct": 0.0,
+    "lane1_pct": 0.0,
+    "nopos": 0
+   },
+   "now_name": "櫻井優",
+   "now_class": "A2",
+   "motor_2r": "46.11"
+  }
+ ],
+ "prev_b2": {
+  "n": 36,
+  "ex12": 17,
+  "r2": 5,
+  "win": 2,
+  "ex12_pct": 47.2,
+  "r2_pct": 13.9,
+  "win_pct": 5.6,
+  "lane1_pct": 5.6,
+  "nopos": 1
+ },
+ "prev_b2_lanes": {
+  "2": 4,
+  "6": 10,
+  "5": 9,
+  "3": 4,
+  "4": 7,
+  "1": 2
+ },
+ "prev_all": {
+  "n": 431,
+  "ex12": 159,
+  "r2": 144,
+  "win": 72,
+  "ex12_pct": 36.9,
+  "r2_pct": 33.4,
+  "win_pct": 16.7,
+  "lane1_pct": 16.7,
+  "nopos": 6
+ },
+ "by_class": {
+  "top5": {
+   "A1": {
+    "n": 323,
+    "ex12": 225,
+    "r2": 182,
+    "win": 114,
+    "ex12_pct": 69.7,
+    "r2_pct": 56.3,
+    "win_pct": 35.3,
+    "lane1_pct": 22.9,
+    "nopos": 5
+   },
+   "A2": {
+    "n": 212,
+    "ex12": 144,
+    "r2": 120,
+    "win": 68,
+    "ex12_pct": 67.9,
+    "r2_pct": 56.6,
+    "win_pct": 32.1,
+    "lane1_pct": 19.3,
+    "nopos": 1
+   },
+   "B1": {
+    "n": 296,
+    "ex12": 161,
+    "r2": 90,
+    "win": 32,
+    "ex12_pct": 54.4,
+    "r2_pct": 30.4,
+    "win_pct": 10.8,
+    "lane1_pct": 14.5,
+    "nopos": 6
+   },
+   "B2": {
+    "n": 100,
+    "ex12": 68,
+    "r2": 10,
+    "win": 3,
+    "ex12_pct": 68.0,
+    "r2_pct": 10.0,
+    "win_pct": 3.0,
+    "lane1_pct": 4.0,
+    "nopos": 2
+   },
+   "A1+A2": {
+    "n": 535,
+    "ex12": 369,
+    "r2": 302,
+    "win": 182,
+    "ex12_pct": 69.0,
+    "r2_pct": 56.4,
+    "win_pct": 34.0,
+    "lane1_pct": 21.5,
+    "nopos": 6
+   },
+   "B1+B2": {
+    "n": 396,
+    "ex12": 229,
+    "r2": 100,
+    "win": 35,
+    "ex12_pct": 57.8,
+    "r2_pct": 25.3,
+    "win_pct": 8.8,
+    "lane1_pct": 11.9,
+    "nopos": 8
+   }
+  },
+  "others": {
+   "A1": {
+    "n": 2708,
+    "ex12": 1125,
+    "r2": 1302,
+    "win": 721,
+    "ex12_pct": 41.5,
+    "r2_pct": 48.1,
+    "win_pct": 26.6,
+    "lane1_pct": 21.5,
+    "nopos": 27
+   },
+   "A2": {
+    "n": 2287,
+    "ex12": 828,
+    "r2": 883,
+    "win": 455,
+    "ex12_pct": 36.2,
+    "r2_pct": 38.6,
+    "win_pct": 19.9,
+    "lane1_pct": 19.2,
+    "nopos": 23
+   },
+   "B1": {
+    "n": 4521,
+    "ex12": 1399,
+    "r2": 1083,
+    "win": 446,
+    "ex12_pct": 30.9,
+    "r2_pct": 24.0,
+    "win_pct": 9.9,
+    "lane1_pct": 14.2,
+    "nopos": 48
+   },
+   "B2": {
+    "n": 724,
+    "ex12": 232,
+    "r2": 63,
+    "win": 27,
+    "ex12_pct": 32.0,
+    "r2_pct": 8.7,
+    "win_pct": 3.7,
+    "lane1_pct": 5.0,
+    "nopos": 11
+   },
+   "A1+A2": {
+    "n": 4995,
+    "ex12": 1953,
+    "r2": 2185,
+    "win": 1176,
+    "ex12_pct": 39.1,
+    "r2_pct": 43.7,
+    "win_pct": 23.5,
+    "lane1_pct": 20.4,
+    "nopos": 50
+   },
+   "B1+B2": {
+    "n": 5245,
+    "ex12": 1631,
+    "r2": 1146,
+    "win": 473,
+    "ex12_pct": 31.1,
+    "r2_pct": 21.8,
+    "win_pct": 9.0,
+    "lane1_pct": 12.9,
+    "nopos": 59
+   }
+  }
+ },
+ "top5_per_motor": {
+  "56": {
+   "A1+A2": {
+    "n": 114,
+    "ex12": 79,
+    "r2": 66,
+    "win": 38,
+    "ex12_pct": 69.3,
+    "r2_pct": 57.9,
+    "win_pct": 33.3,
+    "lane1_pct": 20.2,
+    "nopos": 2
+   },
+   "B1+B2": {
+    "n": 71,
+    "ex12": 46,
+    "r2": 20,
+    "win": 10,
+    "ex12_pct": 64.8,
+    "r2_pct": 28.2,
+    "win_pct": 14.1,
+    "lane1_pct": 14.1,
+    "nopos": 1
+   }
+  },
+  "23": {
+   "A1+A2": {
+    "n": 114,
+    "ex12": 91,
+    "r2": 66,
+    "win": 47,
+    "ex12_pct": 79.8,
+    "r2_pct": 57.9,
+    "win_pct": 41.2,
+    "lane1_pct": 23.7,
+    "nopos": 1
+   },
+   "B1+B2": {
+    "n": 70,
+    "ex12": 54,
+    "r2": 16,
+    "win": 5,
+    "ex12_pct": 77.1,
+    "r2_pct": 22.9,
+    "win_pct": 7.1,
+    "lane1_pct": 11.4,
+    "nopos": 1
+   }
+  },
+  "63": {
+   "A1+A2": {
+    "n": 90,
+    "ex12": 52,
+    "r2": 46,
+    "win": 22,
+    "ex12_pct": 57.8,
+    "r2_pct": 51.1,
+    "win_pct": 24.4,
+    "lane1_pct": 18.9,
+    "nopos": 1
+   },
+   "B1+B2": {
+    "n": 91,
+    "ex12": 47,
+    "r2": 21,
+    "win": 8,
+    "ex12_pct": 51.6,
+    "r2_pct": 23.1,
+    "win_pct": 8.8,
+    "lane1_pct": 12.1,
+    "nopos": 2
+   }
+  },
+  "54": {
+   "A1+A2": {
+    "n": 112,
+    "ex12": 67,
+    "r2": 58,
+    "win": 35,
+    "ex12_pct": 59.8,
+    "r2_pct": 51.8,
+    "win_pct": 31.2,
+    "lane1_pct": 20.5,
+    "nopos": 0
+   },
+   "B1+B2": {
+    "n": 76,
+    "ex12": 33,
+    "r2": 20,
+    "win": 5,
+    "ex12_pct": 43.4,
+    "r2_pct": 26.3,
+    "win_pct": 6.6,
+    "lane1_pct": 11.8,
+    "nopos": 1
+   }
+  },
+  "61": {
+   "A1+A2": {
+    "n": 105,
+    "ex12": 80,
+    "r2": 66,
+    "win": 40,
+    "ex12_pct": 76.2,
+    "r2_pct": 62.9,
+    "win_pct": 38.1,
+    "lane1_pct": 23.8,
+    "nopos": 2
+   },
+   "B1+B2": {
+    "n": 88,
+    "ex12": 49,
+    "r2": 23,
+    "win": 7,
+    "ex12_pct": 55.7,
+    "r2_pct": 26.1,
+    "win_pct": 8.0,
+    "lane1_pct": 10.2,
+    "nopos": 3
+   }
+  }
+ },
+ "entry_class": {
+  "B1": 18,
+  "B2": 5,
+  "A1": 13,
+  "A2": 10
+ },
+ "today": [
+  {
+   "race": 4,
+   "boat": 2,
+   "name": "櫻井優",
+   "class": "A2",
+   "motor": 61,
+   "rank": 5
+  },
+  {
+   "race": 4,
+   "boat": 6,
+   "name": "渡邉優美",
+   "class": "A1",
+   "motor": 63,
+   "rank": 3
+  },
+  {
+   "race": 7,
+   "boat": 6,
+   "name": "伊藤将吉",
+   "class": "A2",
+   "motor": 23,
+   "rank": 2
+  },
+  {
+   "race": 8,
+   "boat": 2,
+   "name": "土屋南",
+   "class": "A2",
+   "motor": 56,
+   "rank": 1
+  },
+  {
+   "race": 8,
+   "boat": 4,
+   "name": "山下大輝",
+   "class": "A1",
+   "motor": 54,
+   "rank": 4
+  },
+  {
+   "race": 11,
+   "boat": 5,
+   "name": "櫻井優",
+   "class": "A2",
+   "motor": 61,
+   "rank": 5
+  },
+  {
+   "race": 12,
+   "boat": 1,
+   "name": "山下大輝",
+   "class": "A1",
+   "motor": 54,
+   "rank": 4
+  },
+  {
+   "race": 12,
+   "boat": 3,
+   "name": "渡邉優美",
+   "class": "A1",
+   "motor": 63,
+   "rank": 3
+  }
+ ]
+}
