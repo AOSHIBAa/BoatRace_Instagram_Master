@@ -1,0 +1,500 @@
+{
+ "races": {
+  "2026-12-16": 12,
+  "2026-12-17": 12
+ },
+ "total": {
+  "n": 143,
+  "ex12": 51,
+  "r2": 48,
+  "win": 24,
+  "nopos": 1,
+  "lane1": 24,
+  "A1": 41,
+  "A": 74
+ },
+ "top5": {
+  "n": 16,
+  "ex12": 7,
+  "r2": 8,
+  "win": 4,
+  "nopos": 0,
+  "lane1": 3,
+  "A1": 7,
+  "A": 16
+ },
+ "others": {
+  "n": 127,
+  "ex12": 44,
+  "r2": 40,
+  "win": 20,
+  "nopos": 1,
+  "lane1": 21,
+  "A1": 34,
+  "A": 58
+ },
+ "others_A": {
+  "n": 58,
+  "ex12": 25,
+  "r2": 23,
+  "win": 13,
+  "nopos": 1,
+  "lane1": 10,
+  "A1": 34,
+  "A": 58
+ },
+ "per_motor": {
+  "56": {
+   "n": 3,
+   "ex12": 3,
+   "r2": 3,
+   "win": 2,
+   "nopos": 0,
+   "lane1": 1,
+   "A1": 0,
+   "A": 3
+  },
+  "23": {
+   "n": 3,
+   "ex12": 2,
+   "r2": 1,
+   "win": 0,
+   "nopos": 0,
+   "lane1": 0,
+   "A1": 0,
+   "A": 3
+  },
+  "63": {
+   "n": 4,
+   "ex12": 1,
+   "r2": 0,
+   "win": 0,
+   "nopos": 0,
+   "lane1": 1,
+   "A1": 4,
+   "A": 4
+  },
+  "54": {
+   "n": 3,
+   "ex12": 0,
+   "r2": 2,
+   "win": 1,
+   "nopos": 0,
+   "lane1": 1,
+   "A1": 3,
+   "A": 3
+  },
+  "61": {
+   "n": 3,
+   "ex12": 1,
+   "r2": 2,
+   "win": 1,
+   "nopos": 0,
+   "lane1": 0,
+   "A1": 0,
+   "A": 3
+  }
+ },
+ "runs": [
+  {
+   "date": "2026-12-16",
+   "race": 4,
+   "boat": 2,
+   "entrance": "2",
+   "name": "櫻井優",
+   "class": "A2",
+   "motor": 61,
+   "ex_rank": 3,
+   "pos": 1,
+   "sanrentan": [
+    "4910"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "race": 4,
+   "boat": 6,
+   "entrance": "5",
+   "name": "渡邉優美",
+   "class": "A1",
+   "motor": 63,
+   "ex_rank": 2,
+   "pos": 3,
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-16",
+   "race": 7,
+   "boat": 6,
+   "entrance": "6",
+   "name": "伊藤将吉",
+   "class": "A2",
+   "motor": 23,
+   "ex_rank": 1,
+   "pos": 5,
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-16",
+   "race": 8,
+   "boat": 2,
+   "entrance": "2",
+   "name": "土屋南",
+   "class": "A2",
+   "motor": 56,
+   "ex_rank": 2,
+   "pos": 2,
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-16",
+   "race": 8,
+   "boat": 4,
+   "entrance": "4",
+   "name": "山下大輝",
+   "class": "A1",
+   "motor": 54,
+   "ex_rank": 4,
+   "pos": 3,
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-16",
+   "race": 11,
+   "boat": 5,
+   "entrance": "5",
+   "name": "櫻井優",
+   "class": "A2",
+   "motor": 61,
+   "ex_rank": 4,
+   "pos": 3,
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-16",
+   "race": 12,
+   "boat": 1,
+   "entrance": "1",
+   "name": "山下大輝",
+   "class": "A1",
+   "motor": 54,
+   "ex_rank": 4,
+   "pos": 1,
+   "sanrentan": [
+    "660"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "race": 12,
+   "boat": 3,
+   "entrance": "3",
+   "name": "渡邉優美",
+   "class": "A1",
+   "motor": 63,
+   "ex_rank": 3,
+   "pos": 5,
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-17",
+   "race": 5,
+   "boat": 2,
+   "entrance": "2",
+   "name": "渡邉優美",
+   "class": "A1",
+   "motor": 63,
+   "ex_rank": 6,
+   "pos": 4,
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-17",
+   "race": 5,
+   "boat": 5,
+   "entrance": "5",
+   "name": "伊藤将吉",
+   "class": "A2",
+   "motor": 23,
+   "ex_rank": 1,
+   "pos": 5,
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-17",
+   "race": 6,
+   "boat": 4,
+   "entrance": "4",
+   "name": "櫻井優",
+   "class": "A2",
+   "motor": 61,
+   "ex_rank": 1,
+   "pos": 2,
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-17",
+   "race": 8,
+   "boat": 1,
+   "entrance": "1",
+   "name": "土屋南",
+   "class": "A2",
+   "motor": 56,
+   "ex_rank": 2,
+   "pos": 1,
+   "sanrentan": [
+    "2190"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "race": 8,
+   "boat": 6,
+   "entrance": "5",
+   "name": "山下大輝",
+   "class": "A1",
+   "motor": 54,
+   "ex_rank": 4,
+   "pos": 2,
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-17",
+   "race": 9,
+   "boat": 2,
+   "entrance": "2",
+   "name": "伊藤将吉",
+   "class": "A2",
+   "motor": 23,
+   "ex_rank": 3,
+   "pos": 2,
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-17",
+   "race": 12,
+   "boat": 1,
+   "entrance": "1",
+   "name": "渡邉優美",
+   "class": "A1",
+   "motor": 63,
+   "ex_rank": 5,
+   "pos": 3,
+   "sanrentan": null
+  },
+  {
+   "date": "2026-12-17",
+   "race": 12,
+   "boat": 5,
+   "entrance": "5",
+   "name": "土屋南",
+   "class": "A2",
+   "motor": 56,
+   "ex_rank": 1,
+   "pos": 1,
+   "sanrentan": [
+    "7220"
+   ]
+  }
+ ],
+ "new_rank": {
+  "56": 1,
+  "23": 2,
+  "63": 3,
+  "54": 5,
+  "61": 4
+ },
+ "today": [
+  {
+   "race": 4,
+   "boat": 1,
+   "name": "伊藤将吉",
+   "class": "A2",
+   "motor": 23,
+   "rank": 2,
+   "new": 2
+  },
+  {
+   "race": 4,
+   "boat": 4,
+   "name": "土屋南",
+   "class": "A2",
+   "motor": 56,
+   "rank": 1,
+   "new": 1
+  },
+  {
+   "race": 5,
+   "boat": 2,
+   "name": "山下大輝",
+   "class": "A1",
+   "motor": 54,
+   "rank": 4,
+   "new": 5
+  },
+  {
+   "race": 5,
+   "boat": 3,
+   "name": "櫻井優",
+   "class": "A2",
+   "motor": 61,
+   "rank": 5,
+   "new": 4
+  },
+  {
+   "race": 8,
+   "boat": 6,
+   "name": "土屋南",
+   "class": "A2",
+   "motor": 56,
+   "rank": 1,
+   "new": 1
+  },
+  {
+   "race": 9,
+   "boat": 6,
+   "name": "櫻井優",
+   "class": "A2",
+   "motor": 61,
+   "rank": 5,
+   "new": 4
+  },
+  {
+   "race": 10,
+   "boat": 5,
+   "name": "渡邉優美",
+   "class": "A1",
+   "motor": 63,
+   "rank": 3,
+   "new": 3
+  },
+  {
+   "race": 11,
+   "boat": 4,
+   "name": "伊藤将吉",
+   "class": "A2",
+   "motor": 23,
+   "rank": 2,
+   "new": 2
+  },
+  {
+   "race": 12,
+   "boat": 3,
+   "name": "山下大輝",
+   "class": "A1",
+   "motor": 54,
+   "rank": 4,
+   "new": 5
+  }
+ ],
+ "race4_5": [
+  [
+   "4",
+   "1",
+   "伊藤将吉",
+   "A2",
+   "23",
+   2,
+   "44.81"
+  ],
+  [
+   "4",
+   "2",
+   "数原魁",
+   "A2",
+   "52",
+   32,
+   "27.61"
+  ],
+  [
+   "4",
+   "3",
+   "一色颯輝",
+   "B1",
+   "20",
+   47,
+   "29.44"
+  ],
+  [
+   "4",
+   "4",
+   "土屋南",
+   "A2",
+   "56",
+   1,
+   "46.49"
+  ],
+  [
+   "4",
+   "5",
+   "濱野斗馬",
+   "A1",
+   "27",
+   46,
+   "26.95"
+  ],
+  [
+   "4",
+   "6",
+   "中井海仁",
+   "B2",
+   "49",
+   60,
+   "30.27"
+  ],
+  [
+   "5",
+   "1",
+   "市川健太",
+   "B1",
+   "2",
+   45,
+   "32.43"
+  ],
+  [
+   "5",
+   "2",
+   "山下大輝",
+   "A1",
+   "54",
+   5,
+   "41.49"
+  ],
+  [
+   "5",
+   "3",
+   "櫻井優",
+   "A2",
+   "61",
+   4,
+   "46.11"
+  ],
+  [
+   "5",
+   "4",
+   "上野拓馬",
+   "B1",
+   "46",
+   43,
+   "28.24"
+  ],
+  [
+   "5",
+   "5",
+   "田中結",
+   "B2",
+   "26",
+   28,
+   "33.33"
+  ],
+  [
+   "5",
+   "6",
+   "木村仁紀",
+   "A1",
+   "8",
+   50,
+   "39.78"
+  ]
+ ]
+}
